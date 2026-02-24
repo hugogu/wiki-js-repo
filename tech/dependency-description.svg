@@ -1,0 +1,88 @@
+<svg height="211" width="363.28313" viewBox="826.5 521.5 363.28313 211" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill="none" stroke-opacity="1" stroke="none" fill-opacity="1" stroke-dasharray="none" id="Engineering">
+    <title>Engineering</title>
+    <g id="Engineering_Upstream_&amp;_Downstream">
+      <title>Upstream &amp; Downstream</title>
+      <g id="Graphic_88">
+        <rect fill="white" height="36" width="80" y="522" x="836"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="522" x="836"></rect>
+        <text fill="black" transform="translate(841 529)">
+          <tspan y="17" x="11" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">依赖方</tspan>
+        </text>
+      </g>
+      <g id="Graphic_89">
+        <rect fill="white" height="36" width="80" y="522" x="1070.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="522" x="1070.5"></rect>
+        <text fill="black" transform="translate(1075.5 529)">
+          <tspan y="17" x="3" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">被依赖方</tspan>
+        </text>
+      </g>
+      <g id="Line_90">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="540" x2="1060.6" y1="540" x1="916"></line>
+      </g>
+      <g id="Graphic_91">
+        <rect fill="white" height="28" width="36" y="526" x="973.6416"></rect>
+        <text fill="black" transform="translate(978.6416 531)">
+          <tspan y="14" x="0" fill="black" font-size="13" font-family="PingFang SC">依赖</tspan>
+        </text>
+      </g>
+      <g id="Graphic_95">
+        <rect fill="white" height="36" width="80" y="609" x="836"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="609" x="836"></rect>
+        <text fill="black" transform="translate(841 616)">
+          <tspan y="17" x="11" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">用户侧</tspan>
+        </text>
+      </g>
+      <g id="Graphic_96">
+        <rect fill="white" height="36" width="80" y="609" x="1070.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="609" x="1070.5"></rect>
+        <text fill="black" transform="translate(1075.5 616)">
+          <tspan y="17" x="11" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">服务侧</tspan>
+        </text>
+      </g>
+      <g id="Line_97">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="627" x2="1060.6" y1="627" x1="916"></line>
+      </g>
+      <g id="Graphic_98">
+        <rect fill="white" height="28" width="36" y="613" x="973.6416"></rect>
+        <text fill="black" transform="translate(978.6416 618)">
+          <tspan y="14" x="0" fill="black" font-size="13" font-family="PingFang SC">依赖</tspan>
+        </text>
+      </g>
+      <g id="Graphic_103">
+        <rect fill="white" height="36" width="80" y="696" x="960.6416"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="696" x="960.6416"></rect>
+        <text fill="black" transform="translate(965.6416 705.29695)">
+          <tspan y="14" x="24.633" fill="black" font-size="14" font-weight="bold" font-family="Helvetica Neue">Me</tspan>
+        </text>
+      </g>
+      <g id="Graphic_104">
+        <rect fill="white" height="36" width="80" y="696" x="827"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="696" x="827"></rect>
+        <text fill="black" transform="translate(832 706.832)">
+          <tspan y="11" x="2.432" fill="black" font-size="12" font-family="Helvetica Neue">Dependents</tspan>
+        </text>
+      </g>
+      <g id="Line_105">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="714" x2="950.7416" y1="714" x1="907"></line>
+      </g>
+      <g id="Graphic_106">
+        <rect fill="white" height="36" width="95" y="696" x="1094.2831"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="95" y="696" x="1094.2831"></rect>
+        <text fill="black" transform="translate(1099.2831 706.832)">
+          <tspan y="11" x="4.046" fill="black" font-size="12" font-family="Helvetica Neue">Dependencies</tspan>
+        </text>
+      </g>
+      <g id="Line_107">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="714" x2="1084.3831" y1="714" x1="1040.6416"></line>
+      </g>
+    </g>
+  </g>
+</svg>

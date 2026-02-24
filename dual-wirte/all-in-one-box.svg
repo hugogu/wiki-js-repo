@@ -1,0 +1,93 @@
+<svg height="426" width="291" viewBox="1229.5 349.5 291 426" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <filter y="306.9" x="1200.4" filterUnits="userSpaceOnUse" id="Shadow">
+      <feGaussianBlur stdDeviation="1.308" result="blur" in="SourceAlpha"></feGaussianBlur>
+      <feOffset dy="2" dx="0" result="offset" in="blur"></feOffset>
+      <feFlood result="flood" flood-opacity=".5" flood-color="black"></feFlood>
+      <feComposite result="color" operator="in" in2="offset" in="flood"></feComposite>
+      <feMerge>
+        <feMergeNode in="color"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Dual_Writes">
+      <title>Dual Writes</title>
+      <g id="Graphic_306">
+        <rect fill="#ccc" height="268.5" width="290" y="506.5" x="1230"></rect>
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1230 506.5 L 1520 506.5 L 1520 775 L 1230 775 Z"></path>
+        <text fill="black" transform="translate(1235 754.636)">
+          <tspan y="12" x="85.946" fill="black" font-size="13" font-family="Helvetica Neue">Transaction Scope</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_307">
+        <rect fill="white" height="43.5" width="125" y="403.15526" x="1251.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="43.5" width="125" y="403.15526" x="1251.25"></rect>
+        <text fill="black" transform="translate(1256.25 416.70926)">
+          <tspan y="13" x="34.302" fill="black" font-size="14" font-family="Helvetica Neue">Service</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_308">
+        <rect fill="white" height="38" width="125" y="533" x="1251.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="533" x="1251.25"></rect>
+        <text fill="black" transform="translate(1256.25 543.804)">
+          <tspan y="13" x="16.788" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity A</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_309">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="393.25526" x2="1313.75" y1="351" x1="1313.75"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Line_310">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="523.1" x2="1313.75" y1="446.65526" x1="1313.75"></line>
+      </g>
+      <g id="Graphic_311">
+        <text fill="black" transform="translate(1284.74 365.69177)">
+          <tspan y="11" x="22026825e-20" fill="black" font-size="12" font-family="Helvetica Neue">1. Request</tspan>
+        </text>
+      </g>
+      <g id="Graphic_312">
+        <text fill="black" transform="translate(1262.408 461.46364)">
+          <tspan y="11" x="55422333e-20" fill="black" font-size="12" font-family="Helvetica Neue">1.1 DB Persistance</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_313">
+        <rect fill="#c0ffc0" height="206" width="125" y="533" x="1376.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="206" width="125" y="533" x="1376.25"></rect>
+        <text fill="black" transform="translate(1381.25 603.216)">
+          <tspan y="13" x="28.849" fill="black" font-size="14" font-family="Helvetica Neue">All in one</tspan>
+          <tspan y="29.392" x="34.288" fill="black" font-size="14" font-family="Helvetica Neue">Outbox</tspan>
+          <tspan y="45.783997" x="8.878" fill="black" font-size="14" font-family="Helvetica Neue">(Without proper </tspan>
+          <tspan y="62.175995" x="20.554" fill="black" font-size="14" font-family="Helvetica Neue">partitioning)</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_314">
+        <rect fill="white" height="38" width="125" y="589" x="1251.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="589" x="1251.25"></rect>
+        <text fill="black" transform="translate(1256.25 599.804)">
+          <tspan y="13" x="16.529" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity B</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_315">
+        <rect fill="white" height="38" width="125" y="645" x="1251.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="645" x="1251.25"></rect>
+        <text fill="black" transform="translate(1256.25 655.804)">
+          <tspan y="13" x="16.27" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity C</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_316">
+        <rect fill="white" height="38" width="125" y="701" x="1251.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="701" x="1251.25"></rect>
+        <text fill="black" transform="translate(1256.25 711.804)">
+          <tspan y="13" x="16.396" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity D</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

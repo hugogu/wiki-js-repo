@@ -1,0 +1,131 @@
+<svg height="328.5" width="792" viewBox="535 -238 792 328.5" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker color="#666a6b" markerHeight="8" markerWidth="8" viewBox="-7 -4 8 8" stroke-miterlimit="10" stroke-linejoin="miter" id="StickArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M -5.76 0 L 0 0 M 0 2.16 L -5.76 0 L 0 -2.16"></path>
+      </g>
+    </marker>
+    <marker color="#666a6b" markerHeight="5" markerWidth="8" viewBox="-7 -4 8 5" stroke-miterlimit="10" stroke-linejoin="miter" id="HalfStickArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M -5.76 0 L 0 0 M 0 -2.16 L -5.76 0"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Sync_To_Async">
+      <title>Sync To Async</title>
+      <g id="Group_632">
+        <title>Class Role</title>
+        <g id="Graphic_635">
+          <title>Object</title>
+          <rect fill="white" height="43.533333" width="131" y="-237" x="536"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="43.533333" width="131" y="-237" x="536"></rect>
+          <text fill="#515556" transform="translate(542 -224.23333)">
+            <tspan y="13" x="41.911" fill="#515556" font-size="13" font-weight="bold" font-family="Avenir">Caller</tspan>
+          </text>
+        </g>
+        <g id="Line_634">
+          <title>Lifeline</title>
+          <line stroke-width="2" stroke-dasharray="8.0,8.0" stroke-linejoin="bevel" stroke-linecap="square" stroke="#666a6b" y2="89.5" x2="601.5" y1="-192.46667" x1="601.5"></line>
+        </g>
+        <g id="Graphic_633">
+          <title>Activation</title>
+          <rect fill="white" height="205.5" width="20" y="-159.80992" x="591.5"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="205.5" width="20" y="-159.80992" x="591.5"></rect>
+        </g>
+      </g>
+      <g id="Group_636">
+        <title>Class Role</title>
+        <g id="Graphic_639">
+          <title>Object</title>
+          <rect fill="white" height="43.533333" width="131" y="-237" x="728"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="43.533333" width="131" y="-237" x="728"></rect>
+          <text fill="#515556" transform="translate(734 -224.23333)">
+            <tspan y="13" x="39.8765" fill="#515556" font-size="13" font-weight="bold" font-family="Avenir">Server</tspan>
+          </text>
+        </g>
+        <g id="Line_638">
+          <title>Lifeline</title>
+          <line stroke-width="2" stroke-dasharray="8.0,8.0" stroke-linejoin="bevel" stroke-linecap="square" stroke="#666a6b" y2="89.5" x2="793.5" y1="-192.46667" x1="793.5"></line>
+        </g>
+        <g id="Graphic_637">
+          <title>Activation</title>
+          <rect fill="white" height="130" width="20" y="-136.4833" x="783.5"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="130" width="20" y="-136.4833" x="783.5"></rect>
+        </g>
+      </g>
+      <g id="Line_640">
+        <title>Simple Message</title>
+        <line stroke-width="2" stroke-linejoin="bevel" stroke-linecap="square" stroke="#666a6b" marker-start="url(#StickArrow_Marker)" y2="-135" x2="612" y1="-135" x1="767.8467"></line>
+      </g>
+      <g id="Line_641">
+        <title>Simple Message</title>
+        <line stroke-width="2" stroke-linejoin="bevel" stroke-linecap="square" stroke="#666a6b" marker-start="url(#StickArrow_Marker)" y2="-6.333333" x2="782.6667" y1="-5.420168" x1="626.81975"></line>
+      </g>
+      <g id="Graphic_642">
+        <text fill="#515556" transform="translate(660.3353 -79.5)">
+          <tspan y="13" x="0" fill="#515556" font-size="13" font-family="Avenir">Synchronous</tspan>
+        </text>
+      </g>
+      <g id="Group_656">
+        <title>Class Role</title>
+        <g id="Graphic_659">
+          <title>Object</title>
+          <rect fill="white" height="43.533333" width="131" y="-237" x="1003"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="43.533333" width="131" y="-237" x="1003"></rect>
+          <text fill="#515556" transform="translate(1009 -224.23333)">
+            <tspan y="13" x="41.911" fill="#515556" font-size="13" font-weight="bold" font-family="Avenir">Caller</tspan>
+          </text>
+        </g>
+        <g id="Line_658">
+          <title>Lifeline</title>
+          <line stroke-width="2" stroke-dasharray="8.0,8.0" stroke-linejoin="bevel" stroke-linecap="square" stroke="#666a6b" y2="89.5" x2="1068.5" y1="-192.46667" x1="1068.5"></line>
+        </g>
+        <g id="Graphic_657">
+          <title>Activation</title>
+          <rect fill="white" height="69.27996" width="20" y="-161.68167" x="1058.5"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="69.27996" width="20" y="-161.68167" x="1058.5"></rect>
+        </g>
+        <g id="Graphic_669">
+          <title>Activation</title>
+          <rect fill="white" height="69.27996" width="20" y="-7.333333" x="1058.045"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="69.27996" width="20" y="-7.333333" x="1058.045"></rect>
+        </g>
+      </g>
+      <g id="Group_660">
+        <title>Class Role</title>
+        <g id="Graphic_663">
+          <title>Object</title>
+          <rect fill="white" height="43.533333" width="131" y="-237" x="1195"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="43.533333" width="131" y="-237" x="1195"></rect>
+          <text fill="#515556" transform="translate(1201 -224.23333)">
+            <tspan y="13" x="39.8765" fill="#515556" font-size="13" font-weight="bold" font-family="Avenir">Server</tspan>
+          </text>
+        </g>
+        <g id="Line_662">
+          <title>Lifeline</title>
+          <line stroke-width="2" stroke-dasharray="8.0,8.0" stroke-linejoin="bevel" stroke-linecap="square" stroke="#666a6b" y2="89.5" x2="1260.5" y1="-192.46667" x1="1260.5"></line>
+        </g>
+        <g id="Graphic_661">
+          <title>Activation</title>
+          <rect fill="white" height="130" width="20" y="-136.4833" x="1250.5"></rect>
+          <rect stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#b9c0c1" height="130" width="20" y="-136.4833" x="1250.5"></rect>
+        </g>
+      </g>
+      <g id="Line_667">
+        <title>Async Message</title>
+        <line stroke-width="2" stroke-linejoin="bevel" stroke-linecap="square" stroke="#666a6b" marker-start="url(#HalfStickArrow_Marker)" y2="-136.83333" x2="1079.1667" y1="-136.83333" x1="1235.0133"></line>
+      </g>
+      <g id="Line_670">
+        <title>Async Message</title>
+        <line stroke-width="2" stroke-linejoin="bevel" stroke-linecap="square" stroke="#666a6b" marker-start="url(#HalfStickArrow_Marker)" y2="-7.333333" x2="1249.8333" y1="-7.942264" x1="1093.5316"></line>
+      </g>
+      <g id="Graphic_671">
+        <text fill="#515556" transform="translate(1131.3565 -75)">
+          <tspan y="13" x="0" fill="#515556" font-size="13" font-family="Avenir">Asynchronous</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

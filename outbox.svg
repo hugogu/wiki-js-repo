@@ -1,0 +1,116 @@
+<svg height="245" width="555" viewBox="798 -464.5 555 245" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <filter y="-489" x="742.5" filterUnits="userSpaceOnUse" id="Shadow">
+      <feGaussianBlur stdDeviation="1.308" result="blur" in="SourceAlpha"></feGaussianBlur>
+      <feOffset dy="2" dx="0" result="offset" in="blur"></feOffset>
+      <feFlood result="flood" flood-opacity=".5" flood-color="black"></feFlood>
+      <feComposite result="color" operator="in" in2="offset" in="flood"></feComposite>
+      <feMerge>
+        <feMergeNode in="color"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Dual_Writes">
+      <title>Dual Writes</title>
+      <g id="Graphic_26">
+        <rect fill="#ccc" height="96" width="290" y="-316" x="798.5"></rect>
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 798.5 -316 L 1088.5 -316 L 1088.5 -220 L 798.5 -220 Z"></path>
+        <text fill="black" transform="translate(803.5 -240.364)">
+          <tspan y="12" x="85.946" fill="black" font-size="13" font-family="Helvetica Neue">Transaction Scope</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_27">
+        <rect fill="white" height="43.5" width="125" y="-400" x="819.75"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="43.5" width="125" y="-400" x="819.75"></rect>
+        <text fill="black" transform="translate(824.75 -386.446)">
+          <tspan y="13" x="34.302" fill="black" font-size="14" font-family="Helvetica Neue">Service</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_28">
+        <rect fill="white" height="38" width="125" y="-289.5" x="819.75"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="-289.5" x="819.75"></rect>
+        <text fill="black" transform="translate(824.75 -278.696)">
+          <tspan y="13" x="23.27" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_29">
+        <path fill="white" d="M 1260.5 -270.5 L 1282.75 -302.875 L 1327.25 -302.875 L 1349.5 -270.5 L 1327.25 -238.125 L 1282.75 -238.125 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1260.5 -270.5 L 1282.75 -302.875 L 1327.25 -302.875 L 1349.5 -270.5 L 1327.25 -238.125 L 1282.75 -238.125 Z"></path>
+        <text fill="black" transform="translate(1287.75 -278.696)">
+          <tspan y="13" x=".527" fill="black" font-size="14" font-family="Helvetica Neue">Topic</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_30">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-409.8996" x2="882.5301" y1="-463" x1="883"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Line_31">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-299.4" x2="882.25" y1="-356.5" x1="882.25"></line>
+      </g>
+      <g id="Graphic_33">
+        <text fill="black" transform="translate(853.7563 -443.7629)">
+          <tspan y="11" x="22026825e-20" fill="black" font-size="12" font-family="Helvetica Neue">1. Request</tspan>
+        </text>
+      </g>
+      <g id="Graphic_34">
+        <text fill="black" transform="translate(830.908 -346.61523)">
+          <tspan y="11" x="55422333e-20" fill="black" font-size="12" font-family="Helvetica Neue">1.1 DB Persistance</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_36">
+        <rect fill="#c0ffc0" height="38" width="125" y="-289.5" x="944.75"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="-289.5" x="944.75"></rect>
+        <text fill="black" transform="translate(949.75 -278.696)">
+          <tspan y="13" x="34.288" fill="black" font-size="14" font-family="Helvetica Neue">Outbox</tspan>
+        </text>
+      </g>
+      <g id="Graphic_37">
+        <rect fill="#c0ffc0" height="38" width="89" y="-289.5" x="1130"></rect>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1130 -289.5 L 1219 -289.5 L 1219 -251.5 L 1130 -251.5 Z M 1138.9 -289.5 L 1138.9 -251.5 M 1210.1 -251.5 L 1210.1 -289.5"></path>
+        <text fill="black" transform="translate(1143.9 -286.892)">
+          <tspan y="13" x="11.413" fill="black" font-size="14" font-family="Helvetica Neue">Async </tspan>
+          <tspan y="29.392" x="16.467" fill="black" font-size="14" font-family="Helvetica Neue">Task</tspan>
+        </text>
+      </g>
+      <g id="Line_38">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-270.5" x2="1120.1" y1="-270.5" x1="1069.75"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Line_39">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-270.5" x2="1250.6" y1="-270.5" x1="1219"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_58">
+        <path fill="#ffffc0" d="M 1124 -409.3075 C 1124 -416.41225 1122.4125 -417.29125 1110.8162 -424.3225 L 1110.6938 -424.39525 C 1099.0363 -431.5 1098.915 -431.5 1086.9512 -431.5 C 1071.0212 -431.5 999 -431.5 999 -431.5 L 999 -356.5 L 1124 -356.5 L 1124 -409.3075 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1124 -409.3075 C 1124 -416.41225 1122.4125 -417.29125 1110.8162 -424.3225 L 1110.6938 -424.39525 C 1099.0363 -431.5 1098.915 -431.5 1086.9512 -431.5 C 1071.0212 -431.5 999 -431.5 999 -431.5 L 999 -356.5 L 1124 -356.5 L 1124 -409.3075 Z M 1124 -409.6735 C 1124 -416.41225 1123.8775 -416.41225 1098.915 -416.41225 L 1098.915 -416.41225 C 1098.915 -431.4265 1098.915 -431.5 1087.6838 -431.5"></path>
+        <text fill="black" transform="translate(1004 -426.784)">
+          <tspan y="13" x="0" fill="black" font-size="14" font-family="Helvetica Neue">Save entity &amp; </tspan>
+          <tspan y="29.392" x="0" fill="black" font-size="14" font-family="Helvetica Neue">messages to send </tspan>
+          <tspan y="45.783997" x="0" fill="black" font-size="14" font-family="Helvetica Neue">in the same DB </tspan>
+          <tspan y="62.175995" x="0" fill="black" font-size="14" font-family="Helvetica Neue">transaction.</tspan>
+        </text>
+      </g>
+      <g id="Line_59">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="-316" x2="988.4524" y1="-356.5" x1="1026.381"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_60">
+        <path fill="#ffffc0" d="M 1308.5 -409.3075 C 1308.5 -416.41225 1306.9125 -417.29125 1295.3162 -424.3225 L 1295.1938 -424.39525 C 1283.5363 -431.5 1283.415 -431.5 1271.4512 -431.5 C 1255.5212 -431.5 1183.5 -431.5 1183.5 -431.5 L 1183.5 -356.5 L 1308.5 -356.5 L 1308.5 -409.3075 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1308.5 -409.3075 C 1308.5 -416.41225 1306.9125 -417.29125 1295.3162 -424.3225 L 1295.1938 -424.39525 C 1283.5363 -431.5 1283.415 -431.5 1271.4512 -431.5 C 1255.5212 -431.5 1183.5 -431.5 1183.5 -431.5 L 1183.5 -356.5 L 1308.5 -356.5 L 1308.5 -409.3075 Z M 1308.5 -409.6735 C 1308.5 -416.41225 1308.3775 -416.41225 1283.415 -416.41225 L 1283.415 -416.41225 C 1283.415 -431.4265 1283.415 -431.5 1272.1838 -431.5"></path>
+        <text fill="black" transform="translate(1188.5 -426.784)">
+          <tspan y="13" x="0" fill="black" font-size="14" font-family="Helvetica Neue">Asynchronous </tspan>
+          <tspan y="29.392" x="0" fill="black" font-size="14" font-family="Helvetica Neue">task to deliver the </tspan>
+          <tspan y="45.783997" x="0" fill="black" font-size="14" font-family="Helvetica Neue">messages and </tspan>
+          <tspan y="62.175995" x="0" fill="black" font-size="14" font-family="Helvetica Neue">maintain status.</tspan>
+        </text>
+      </g>
+      <g id="Line_61">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="-289.5" x2="1185.5" y1="-356.5" x1="1224.2895"></line>
+      </g>
+    </g>
+  </g>
+</svg>

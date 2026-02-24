@@ -1,0 +1,129 @@
+<svg height="225.5" width="486.5" viewBox="-852 -1087 486.5 225.5" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker color="black" markerHeight="5" markerWidth="10" viewBox="-1 -1 10 5" stroke-miterlimit="10" stroke-linejoin="miter" id="HalfStickArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M 8 0 L 0 0 M 0 3 L 8 0"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Sync_To_Async">
+      <title>Sync To Async</title>
+      <g id="Graphic_574">
+        <rect fill="white" height="27" width="70" y="-996.5" x="-589"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="27" width="70" y="-996.5" x="-589"></rect>
+        <text fill="black" transform="translate(-584 -991.5)">
+          <tspan y="13" x="12" fill="black" font-size="12" font-family="PingFang SC">调用方</tspan>
+        </text>
+      </g>
+      <g id="Graphic_575">
+        <circle fill="white" r="24.0000383496454" cy="-983" cx="-401"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" r="24.0000383496454" cy="-983" cx="-401"></circle>
+        <text fill="black" transform="translate(-420.2 -1e3)">
+          <tspan y="13" x="7.200001" fill="black" font-size="12" font-family="PingFang SC">消息</tspan>
+          <tspan y="30" x="7.200001" fill="black" font-size="12" font-family="PingFang SC">中介</tspan>
+        </text>
+      </g>
+      <g id="Line_576">
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#HalfStickArrow_Marker)" d="M -519 -992.025 C -505.87063 -994.4921 -490.05 -996.5 -473.33333 -996.5 C -458.0434 -996.5 -444.54004 -994.8202 -433.4653 -992.6457"></path>
+      </g>
+      <g id="Graphic_577">
+        <rect fill="white" height="27" width="70" y="-889" x="-436"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="27" width="70" y="-889" x="-436"></rect>
+        <text fill="black" transform="translate(-431 -884)">
+          <tspan y="13" x="12" fill="black" font-size="12" font-family="PingFang SC">服务方</tspan>
+        </text>
+      </g>
+      <g id="Line_578">
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#HalfStickArrow_Marker)" d="M -390.25204 -961.5339 C -386.55805 -951.8544 -383.33333 -939.6783 -383.33333 -926.6667 C -383.33333 -915.7059 -385.6216 -906.0072 -388.5511 -898.0819"></path>
+      </g>
+      <g id="Line_579">
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#HalfStickArrow_Marker)" d="M -410.1688 -889 C -414.75144 -897.6513 -419.33333 -910.1081 -419.33333 -925.3333 C -419.33333 -934.859 -417.5398 -944.0673 -415.0747 -952.225"></path>
+      </g>
+      <g id="Line_580">
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#HalfStickArrow_Marker)" d="M -423.44755 -974.4917 C -433.94665 -971.7945 -448.12993 -969.5 -466 -969.5 C -480.87853 -969.5 -495.91125 -971.0906 -509.2393 -973.1799"></path>
+      </g>
+      <g id="Graphic_581">
+        <text fill="black" transform="translate(-486.45093 -1015.797)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">消息</tspan>
+        </text>
+      </g>
+      <g id="Graphic_582">
+        <rect fill="white" height="27" width="70" y="-996.5" x="-851.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="27" width="70" y="-996.5" x="-851.5"></rect>
+        <text fill="black" transform="translate(-846.5 -991.5)">
+          <tspan y="13" x="12" fill="black" font-size="12" font-family="PingFang SC">调用方</tspan>
+        </text>
+      </g>
+      <g id="Graphic_583">
+        <rect fill="white" height="27" width="70" y="-996.5" x="-698.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="27" width="70" y="-996.5" x="-698.5"></rect>
+        <text fill="black" transform="translate(-693.5 -991.5)">
+          <tspan y="13" x="12" fill="black" font-size="12" font-family="PingFang SC">服务方</tspan>
+        </text>
+      </g>
+      <g id="Line_584">
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#HalfStickArrow_Marker)" d="M -781.5 -993.1037 C -770.8731 -995.0516 -758.19785 -996.5 -744 -996.5 C -731.2962 -996.5 -719.1241 -995.3404 -708.2634 -993.7009"></path>
+      </g>
+      <g id="Line_585">
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#HalfStickArrow_Marker)" d="M -698.5 -973.2587 C -709.9287 -971.1307 -723.6016 -969.5 -738.6667 -969.5 C -750.5274 -969.5 -761.7249 -970.5108 -771.734 -971.9792"></path>
+      </g>
+      <g id="Graphic_586">
+        <text fill="black" transform="translate(-751.944 -1015.761)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">命令</tspan>
+        </text>
+      </g>
+      <g id="Graphic_587">
+        <text fill="black" transform="translate(-749.9041 -967.2014)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">回调</tspan>
+        </text>
+      </g>
+      <g id="Graphic_588">
+        <path fill="#ffffc0" d="M -641.5 -1073.7763 C -641.5 -1077.8497 -643.278 -1078.3536 -656.2658 -1082.3849 L -656.403 -1082.4266 C -669.4594 -1086.5 -669.5952 -1086.5 -682.9946 -1086.5 C -700.8362 -1086.5 -781.5 -1086.5 -781.5 -1086.5 L -781.5 -1043.5 L -641.5 -1043.5 L -641.5 -1073.7763 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M -641.5 -1073.7763 C -641.5 -1077.8497 -643.278 -1078.3536 -656.2658 -1082.3849 L -656.403 -1082.4266 C -669.4594 -1086.5 -669.5952 -1086.5 -682.9946 -1086.5 C -700.8362 -1086.5 -781.5 -1086.5 -781.5 -1086.5 L -781.5 -1043.5 L -641.5 -1043.5 L -641.5 -1073.7763 Z M -641.5 -1073.9861 C -641.5 -1077.8497 -641.6372 -1077.8497 -669.5952 -1077.8497 L -669.5952 -1077.8497 C -669.5952 -1086.4579 -669.5952 -1086.5 -682.1742 -1086.5"></path>
+        <text fill="black" transform="translate(-776.5 -1082)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">服务方定义命令结构。</tspan>
+          <tspan y="30" x="0" fill="black" font-size="12" font-family="PingFang SC">调用方需要知道命令。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_589">
+        <text fill="black" transform="translate(-479.6247 -967.2063)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">监听</tspan>
+        </text>
+      </g>
+      <g id="Line_590">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="-1009.961" x2="-734.3414" y1="-1043.5" x1="-720.4226"></line>
+      </g>
+      <g id="Graphic_591">
+        <path fill="#ffffc0" d="M -484 -1073.7763 C -484 -1077.8497 -485.778 -1078.3536 -498.7658 -1082.3849 L -498.903 -1082.4266 C -511.9594 -1086.5 -512.0952 -1086.5 -525.4946 -1086.5 C -543.3362 -1086.5 -624 -1086.5 -624 -1086.5 L -624 -1043.5 L -484 -1043.5 L -484 -1073.7763 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M -484 -1073.7763 C -484 -1077.8497 -485.778 -1078.3536 -498.7658 -1082.3849 L -498.903 -1082.4266 C -511.9594 -1086.5 -512.0952 -1086.5 -525.4946 -1086.5 C -543.3362 -1086.5 -624 -1086.5 -624 -1086.5 L -624 -1043.5 L -484 -1043.5 L -484 -1073.7763 Z M -484 -1073.9861 C -484 -1077.8497 -484.1372 -1077.8497 -512.0952 -1077.8497 L -512.0952 -1077.8497 C -512.0952 -1086.4579 -512.0952 -1086.5 -524.6742 -1086.5"></path>
+        <text fill="black" transform="translate(-619 -1082)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">发送方定义消息结构。</tspan>
+          <tspan y="30" x="0" fill="black" font-size="12" font-family="PingFang SC">接收方需要识别消息。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_592">
+        <path fill="#ffffc0" d="M -548.5 -922.2464 C -548.5 -930.2511 -550.13195 -931.2415 -562.0529 -939.1634 L -562.1788 -939.2453 C -574.16274 -947.25 -574.2874 -947.25 -586.5861 -947.25 C -602.96216 -947.25 -677 -947.25 -677 -947.25 L -677 -862.75 L -548.5 -862.75 L -548.5 -922.2464 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M -548.5 -922.2464 C -548.5 -930.2511 -550.13195 -931.2415 -562.0529 -939.1634 L -562.1788 -939.2453 C -574.16274 -947.25 -574.2874 -947.25 -586.5861 -947.25 C -602.96216 -947.25 -677 -947.25 -677 -947.25 L -677 -862.75 L -548.5 -862.75 L -548.5 -922.2464 Z M -548.5 -922.6588 C -548.5 -930.2511 -548.6259 -930.2511 -574.2874 -930.2511 L -574.2874 -930.2511 C -574.2874 -947.1672 -574.2874 -947.25 -585.8331 -947.25"></path>
+        <text fill="black" transform="translate(-672 -939)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">从调用的角度来看，</tspan>
+          <tspan y="30" x="0" fill="black" font-size="12" font-family="PingFang SC">无论是异步</tspan>
+          <tspan y="30" fill="black" font-size="12" font-family="Helvetica Neue">RPC</tspan>
+          <tspan y="30" fill="black" font-size="12" font-family="PingFang SC">，还</tspan>
+          <tspan y="47" x="0" fill="black" font-size="12" font-family="PingFang SC">是消息，本质上是一</tspan>
+          <tspan y="64" x="0" fill="black" font-size="12" font-family="PingFang SC">样的。</tspan>
+        </text>
+      </g>
+      <g id="Line_593">
+        <line stroke-width="1" stroke-dasharray="1.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="-970.8021" x2="-715.11586" y1="-946.3007" x1="-677"></line>
+      </g>
+      <g id="Line_594">
+        <line stroke-width="1" stroke-dasharray="1.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="-971.3253" x2="-495.6556" y1="-936.215" x1="-557.64134"></line>
+      </g>
+      <g id="Line_595">
+        <line stroke-width="1" stroke-dasharray="1.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="-1009.997" x2="-490.1278" y1="-1043.5" x1="-529.0331"></line>
+      </g>
+    </g>
+  </g>
+</svg>

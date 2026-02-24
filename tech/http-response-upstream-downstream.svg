@@ -1,0 +1,82 @@
+<svg height="192.5" width="330.5" viewBox="338.5488 499 330.5 192.5" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill="none" stroke-opacity="1" stroke="none" fill-opacity="1" stroke-dasharray="none" id="Engineering">
+    <title>Engineering</title>
+    <g id="Engineering_Upstream_&amp;_Downstream">
+      <title>Upstream &amp; Downstream</title>
+      <g id="Graphic_68">
+        <rect fill="white" height="36" width="80" y="571.5" x="346.5488"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="571.5" x="346.5488"></rect>
+        <text fill="black" transform="translate(351.5488 578.5)">
+          <tspan y="17" x="19" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">？游</tspan>
+        </text>
+      </g>
+      <g id="Graphic_69">
+        <rect fill="white" height="36" width="80" y="571.5" x="581.0488"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="571.5" x="581.0488"></rect>
+        <text fill="black" transform="translate(586.0488 578.5)">
+          <tspan y="17" x="19" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">？游</tspan>
+        </text>
+      </g>
+      <g id="Line_70">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" d="M 426.5488 579.6179 C 448.05275 575.43036 476.50485 571.5 507.5488 571.5 C 531.84666 571.5 553.5535 573.90776 571.31436 576.9621"></path>
+      </g>
+      <g id="Line_71">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" d="M 581.0488 600.2296 C 561.7499 604.0848 536.48693 607.5 507.5488 607.5 C 480.9856 607.5 456.32007 604.62234 436.28134 601.1682"></path>
+      </g>
+      <g id="Graphic_72">
+        <rect fill="white" height="28" width="36" y="557.5011" x="488.6426"></rect>
+        <text fill="black" transform="translate(493.6426 562.5011)">
+          <tspan y="14" x="0" fill="black" font-size="13" font-family="PingFang SC">请求</tspan>
+        </text>
+      </g>
+      <g id="Graphic_73">
+        <rect fill="white" height="28" width="36" y="593.4997" x="489.06195"></rect>
+        <text fill="black" transform="translate(494.06195 598.4997)">
+          <tspan y="14" x="0" fill="black" font-size="13" font-family="PingFang SC">响应</tspan>
+        </text>
+      </g>
+      <g id="Graphic_74">
+        <path fill="#ffffc0" d="M 568.49064 510.1524 C 568.49064 506.7421 566.93035 506.3202 555.5329 502.9452 L 555.4125 502.9103 C 543.9548 499.5 543.8356 499.5 532.07694 499.5 C 516.42 499.5 445.63327 499.5 445.63327 499.5 L 445.63327 535.5 L 568.49064 535.5 L 568.49064 510.1524 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 568.49064 510.1524 C 568.49064 506.7421 566.93035 506.3202 555.5329 502.9452 L 555.4125 502.9103 C 543.9548 499.5 543.8356 499.5 532.07694 499.5 C 516.42 499.5 445.63327 499.5 445.63327 499.5 L 445.63327 535.5 L 568.49064 535.5 L 568.49064 510.1524 Z M 568.49064 509.9767 C 568.49064 506.7421 568.37024 506.7421 543.8356 506.7421 L 543.8356 506.7421 C 543.8356 499.5353 543.8356 499.5 532.7969 499.5"></path>
+        <text fill="black" transform="translate(450.63327 509)">
+          <tspan y="13" x="8.428684" fill="black" font-size="12" font-family="PingFang SC">既是上游也是下游</tspan>
+        </text>
+      </g>
+      <g id="Line_75">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="571.5" x2="416.6771" y1="535.5" x1="476.93367"></line>
+      </g>
+      <g id="Line_76">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="571.5" x2="592.5521" y1="535.5" x1="535.55867"></line>
+      </g>
+      <g id="Graphic_77">
+        <path fill="#ffffc0" d="M 668.5488 658.6114 C 668.5488 654.2538 667.3423 653.7147 658.5292 649.4022 L 658.4361 649.3576 C 649.57636 645 649.4842 645 640.39176 645 C 628.28496 645 573.5488 645 573.5488 645 L 573.5488 691 L 668.5488 691 L 668.5488 658.6114 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 668.5488 658.6114 C 668.5488 654.2538 667.3423 653.7147 658.5292 649.4022 L 658.4361 649.3576 C 649.57636 645 649.4842 645 640.39176 645 C 628.28496 645 573.5488 645 573.5488 645 L 573.5488 691 L 668.5488 691 L 668.5488 658.6114 Z M 668.5488 658.3869 C 668.5488 654.2538 668.4557 654.2538 649.4842 654.2538 L 649.4842 654.2538 C 649.4842 645.0451 649.4842 645 640.94846 645"></path>
+        <text fill="black" transform="translate(578.5488 651)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">请求流的下游，</tspan>
+          <tspan y="30" x="0" fill="black" font-size="12" font-family="PingFang SC">响应流的上游。</tspan>
+        </text>
+      </g>
+      <g id="Line_78">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="645" x2="621.0488" y1="607.5" x1="621.0488"></line>
+      </g>
+      <g id="Graphic_79">
+        <path fill="#ffffc0" d="M 434.0488 658.6114 C 434.0488 654.2538 432.8423 653.7147 424.02916 649.4022 L 423.93606 649.3576 C 415.07636 645 414.9842 645 405.89176 645 C 393.78496 645 339.0488 645 339.0488 645 L 339.0488 691 L 434.0488 691 L 434.0488 658.6114 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 434.0488 658.6114 C 434.0488 654.2538 432.8423 653.7147 424.02916 649.4022 L 423.93606 649.3576 C 415.07636 645 414.9842 645 405.89176 645 C 393.78496 645 339.0488 645 339.0488 645 L 339.0488 691 L 434.0488 691 L 434.0488 658.6114 Z M 434.0488 658.3869 C 434.0488 654.2538 433.9557 654.2538 414.9842 654.2538 L 414.9842 654.2538 C 414.9842 645.0451 414.9842 645 406.44846 645"></path>
+        <text fill="black" transform="translate(344.0488 651)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">请求流的上游，</tspan>
+          <tspan y="30" x="0" fill="black" font-size="12" font-family="PingFang SC">响应流的下游。</tspan>
+        </text>
+      </g>
+      <g id="Line_80">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="645" x2="386.5488" y1="607.5" x1="386.5488"></line>
+      </g>
+    </g>
+  </g>
+</svg>

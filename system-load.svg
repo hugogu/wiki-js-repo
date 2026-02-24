@@ -1,0 +1,99 @@
+<svg height="192.11594" width="499.5396" viewBox="584.7104 -824.5 499.5396 192.11594" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <filter y="-843.7116" x="534.7564" filterUnits="userSpaceOnUse" id="Shadow">
+      <feGaussianBlur stdDeviation="1.308" result="blur" in="SourceAlpha"></feGaussianBlur>
+      <feOffset dy="2" dx="0" result="offset" in="blur"></feOffset>
+      <feFlood result="flood" flood-opacity=".5" flood-color="black"></feFlood>
+      <feComposite result="color" operator="in" in2="offset" in="flood"></feComposite>
+      <feMerge>
+        <feMergeNode in="color"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Dual_Writes">
+      <title>Dual Writes</title>
+      <g filter="url(#Shadow)" id="Graphic_332">
+        <rect fill="white" height="43.5" width="125" y="-823" x="588.2104"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="43.5" width="125" y="-823" x="588.2104"></rect>
+        <text fill="black" transform="translate(593.2104 -810.25)">
+          <tspan y="14" x="22.9915" fill="black" font-size="13" font-family="PingFang SC">Async Task</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_336">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-773.389" x2="686.2206" y1="-684.5" x1="799.5138"></line>
+      </g>
+      <g id="Graphic_338">
+        <text fill="black" transform="translate(647.0124 -761.617)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Load Unsent Messages</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_339">
+        <rect fill="#c0ffc0" height="38" width="125" y="-684.5" x="761.2302"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="-684.5" x="761.2302"></rect>
+        <text fill="black" transform="translate(766.2302 -673.696)">
+          <tspan y="13" x="34.288" fill="black" font-size="14" font-family="Helvetica Neue">Outbox</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_347">
+        <rect fill="white" height="43.5" width="125" y="-823" x="761.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="43.5" width="125" y="-823" x="761.5"></rect>
+        <text fill="black" transform="translate(766.5 -810.25)">
+          <tspan y="14" x="22.9915" fill="black" font-size="13" font-family="PingFang SC">Async Task</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_348">
+        <rect fill="white" height="43.5" width="125" y="-823" x="934.7896"></rect>
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 934.7896 -823 L 1059.7896 -823 L 1059.7896 -779.5 L 934.7896 -779.5 Z"></path>
+        <text fill="black" transform="translate(939.7896 -810.25)">
+          <tspan y="14" x="5.305" fill="black" font-size="13" font-family="PingFang SC">More Async Task</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_349">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-769.6" x2="823.9371" y1="-684.5" x1="823.768"></line>
+      </g>
+      <g id="Graphic_350">
+        <text fill="black" transform="translate(760.513 -738.4807)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Load Unsent Messages</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_353">
+        <path fill="#ffffc0" d="M 1080.75 -702.6613 C 1080.75 -711.3764 1078.8831 -712.4547 1065.2459 -721.0797 L 1065.1018 -721.1689 C 1051.3926 -729.8841 1051.25 -729.8841 1037.1807 -729.8841 C 1018.447 -729.8841 933.75 -729.8841 933.75 -729.8841 L 933.75 -637.88406 L 1080.75 -637.88406 L 1080.75 -702.6613 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1080.75 -702.6613 C 1080.75 -711.3764 1078.8831 -712.4547 1065.2459 -721.0797 L 1065.1018 -721.1689 C 1051.3926 -729.8841 1051.25 -729.8841 1037.1807 -729.8841 C 1018.447 -729.8841 933.75 -729.8841 933.75 -729.8841 L 933.75 -637.88406 L 1080.75 -637.88406 L 1080.75 -702.6613 Z M 1080.75 -703.1102 C 1080.75 -711.3764 1080.606 -711.3764 1051.25 -711.3764 L 1051.25 -711.3764 C 1051.25 -729.7939 1051.25 -729.8841 1038.0421 -729.8841"></path>
+        <text fill="black" transform="translate(938.75 -724.8641)">
+          <tspan y="13" x="0" fill="black" font-size="14" font-family="Helvetica Neue">As pods grow more </tspan>
+          <tspan y="29.392" x="0" fill="black" font-size="14" font-family="Helvetica Neue">and more, it will </tspan>
+          <tspan y="45.783997" x="0" fill="black" font-size="14" font-family="Helvetica Neue">overload DB for </tspan>
+          <tspan y="62.175995" x="0" fill="black" font-size="14" font-family="Helvetica Neue">pulling pending </tspan>
+          <tspan y="78.56799" x="0" fill="black" font-size="14" font-family="Helvetica Neue">messages</tspan>
+        </text>
+      </g>
+    </g>
+    <g id="System_Design_Principles">
+      <title>Principles</title>
+      <g filter="url(#Shadow)" id="Line_351">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-773.40075" x2="961.6837" y1="-684.5" x1="848.0221"></line>
+      </g>
+      <g id="Graphic_352">
+        <text fill="black" transform="translate(874.4162 -761.86)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Load Unsent Messages</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_354">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" d="M 629.4403 -779.5 C 616.2775 -761.7882 606.71564 -736.1763 634.9804 -714 C 660.2345 -694.18585 709.56775 -681.9147 751.4653 -674.6736"></path>
+      </g>
+      <g id="Graphic_355">
+        <text fill="black" transform="translate(609.5351 -712.56046)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Update Status</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

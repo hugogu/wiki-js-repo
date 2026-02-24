@@ -1,0 +1,57 @@
+<svg height="187" width="315.5" viewBox="835.5 174.5 315.5 187" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill="none" stroke-opacity="1" stroke="none" fill-opacity="1" stroke-dasharray="none" id="Engineering">
+    <title>Engineering</title>
+    <g id="Engineering_Upstream_&amp;_Downstream">
+      <title>Upstream &amp; Downstream</title>
+      <g id="Graphic_81">
+        <rect fill="white" height="36" width="80" y="244.5" x="836"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="244.5" x="836"></rect>
+        <text fill="black" transform="translate(841 251.5)">
+          <tspan y="17" x="19" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">下游</tspan>
+        </text>
+      </g>
+      <g id="Graphic_82">
+        <rect fill="white" height="36" width="80" y="244.5" x="1070.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="244.5" x="1070.5"></rect>
+        <text fill="black" transform="translate(1075.5 251.5)">
+          <tspan y="17" x="19" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">上游</tspan>
+        </text>
+      </g>
+      <g id="Line_83">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="262.5" x2="1060.6" y1="262.5" x1="916"></line>
+      </g>
+      <g id="Graphic_84">
+        <rect fill="white" height="28" width="36" y="248.5" x="973.6416"></rect>
+        <text fill="black" transform="translate(978.6416 253.5)">
+          <tspan y="14" x="0" fill="black" font-size="13" font-family="PingFang SC">依赖</tspan>
+        </text>
+      </g>
+      <g id="Graphic_85">
+        <path fill="#ffffc0" d="M 1045.8208 185.6524 C 1045.8208 182.24212 1044.4446 181.8202 1034.3922 178.4452 L 1034.286 178.41028 C 1024.1805 175 1024.0754 175 1013.7044 175 C 999.8952 175 937.4623 175 937.4623 175 L 937.4623 211 L 1045.8208 211 L 1045.8208 185.6524 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1045.8208 185.6524 C 1045.8208 182.24212 1044.4446 181.8202 1034.3922 178.4452 L 1034.286 178.41028 C 1024.1805 175 1024.0754 175 1013.7044 175 C 999.8952 175 937.4623 175 937.4623 175 L 937.4623 211 L 1045.8208 211 L 1045.8208 185.6524 Z M 1045.8208 185.47672 C 1045.8208 182.24212 1045.7146 182.24212 1024.0754 182.24212 L 1024.0754 182.24212 C 1024.0754 175.03528 1024.0754 175 1014.3394 175"></path>
+        <text fill="black" transform="translate(942.4623 184.5)">
+          <tspan y="13" x="7.179218" fill="black" font-size="12" font-family="PingFang SC">架构与组件关系</tspan>
+        </text>
+      </g>
+      <g id="Line_86">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="262.5" x2="950.151" y1="211" x1="980.8958"></line>
+      </g>
+      <g id="Graphic_87">
+        <path fill="#ffffc0" d="M 1041.6604 319.81015 C 1041.6604 314.26844 1040.3899 313.58282 1031.1094 308.09845 L 1031.0114 308.0417 C 1021.6819 302.5 1021.5848 302.5 1012.0102 302.5 C 999.2614 302.5 941.6227 302.5 941.6227 302.5 L 941.6227 361 L 1041.6604 361 L 1041.6604 319.81015 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1041.6604 319.81015 C 1041.6604 314.26844 1040.3899 313.58282 1031.1094 308.09845 L 1031.0114 308.0417 C 1021.6819 302.5 1021.5848 302.5 1012.0102 302.5 C 999.2614 302.5 941.6227 302.5 941.6227 302.5 L 941.6227 361 L 1041.6604 361 L 1041.6604 319.81015 Z M 1041.6604 319.52467 C 1041.6604 314.26844 1041.5624 314.26844 1021.5848 314.26844 L 1021.5848 314.26844 C 1021.5848 302.55733 1021.5848 302.5 1012.5965 302.5"></path>
+        <text fill="black" transform="translate(946.6227 306.25)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">下游依赖上游，</tspan>
+          <tspan y="30" x="0" fill="black" font-size="12" font-family="PingFang SC">上游可以不感知</tspan>
+          <tspan y="47" x="0" fill="black" font-size="12" font-family="PingFang SC">下游存在。</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

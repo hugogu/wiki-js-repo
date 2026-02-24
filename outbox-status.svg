@@ -1,0 +1,125 @@
+<svg height="228.3884" width="838" viewBox="-652 -172.3884 838 228.3884" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <filter y="-195.22725" x="-735.8" filterUnits="userSpaceOnUse" id="Shadow">
+      <feGaussianBlur stdDeviation="1.308" result="blur" in="SourceAlpha"></feGaussianBlur>
+      <feOffset dy="2" dx="0" result="offset" in="blur"></feOffset>
+      <feFlood result="flood" flood-opacity=".5" flood-color="black"></feFlood>
+      <feComposite result="color" operator="in" in2="offset" in="flood"></feComposite>
+      <feMerge>
+        <feMergeNode in="color"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Dual_Writes">
+      <title>Dual Writes</title>
+      <g filter="url(#Shadow)" id="Graphic_11">
+        <rect fill="white" height="38" width="100" y="-69.5" x="-367.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="100" y="-69.5" x="-367.5"></rect>
+        <text fill="black" transform="translate(-362.5 -58.696)">
+          <tspan y="13" x="21.928" fill="black" font-size="14" font-family="Helvetica Neue">READY</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_12">
+        <rect fill="white" height="38" width="100" y="12.5" x="-4"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="100" y="12.5" x="-4"></rect>
+        <text fill="black" transform="translate(1 23.304)">
+          <tspan y="13" x="27.115" fill="black" font-size="14" font-family="Helvetica Neue">SENT</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_13">
+        <rect fill="white" height="38" width="100" y="-69.5" x="-191"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="100" y="-69.5" x="-191"></rect>
+        <text fill="black" transform="translate(-186 -58.696)">
+          <tspan y="13" x="14.025" fill="black" font-size="14" font-family="Helvetica Neue">SENDING</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_14">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="8.524265" x2="-6.3958844" y1="-31.5" x1="-97.67073"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Line_15">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-50.5" x2="-200.9" y1="-50.5" x1="-267.5"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_184">
+        <rect fill="white" height="38" width="100" y="-169" x="-4"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="100" y="-169" x="-4"></rect>
+        <text fill="black" transform="translate(1 -158.196)">
+          <tspan y="13" x="21.921" fill="black" font-size="14" font-family="Helvetica Neue">FAILED</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_185">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-126.34967" x2="1.5516391" y1="-69.5" x1="-105.29146"></line>
+      </g>
+      <g id="Graphic_186">
+        <circle fill="black" r="12.7500203732492" cy="-50.5" cx="-638.75"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="12.7500203732492" cy="-50.5" cx="-638.75"></circle>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_187">
+        <rect fill="white" height="38" width="100" y="-69.5" x="-581.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="100" y="-69.5" x="-581.25"></rect>
+        <text fill="black" transform="translate(-576.25 -58.696)">
+          <tspan y="13" x="29.187" fill="black" font-size="14" font-family="Helvetica Neue">NEW</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_188">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-50.5" x2="-377.4" y1="-50.5" x1="-481.25"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Line_189">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-50.5" x2="-591.15" y1="-50.5" x1="-626"></line>
+      </g>
+      <g id="Line_190">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" d="M -141 -31.5 L -141 22.557434 L -317.5 22.557434 L -317.5 -21.6"></path>
+      </g>
+      <g id="Line_191">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" d="M -4 -150 L -14 -150 L -174.47046 -149.84204 L -317.5 -149.84204 L -317.5 -79.4"></path>
+      </g>
+      <g id="Graphic_193">
+        <circle fill="white" r="15.8750253666926" cy="31.5" cx="169.625"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="15.8750253666926" cy="31.5" cx="169.625"></circle>
+      </g>
+      <g id="Graphic_192">
+        <circle fill="black" r="12.7500203732492" cy="31.5" cx="169.625"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="12.7500203732492" cy="31.5" cx="169.625"></circle>
+      </g>
+      <g filter="url(#Shadow)" id="Line_194">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="31.5" x2="143.85" y1="31.5" x1="96"></line>
+      </g>
+      <g id="Graphic_196">
+        <text fill="black" transform="translate(-136.5962 -109.26663)">
+          <tspan y="12" x="0" fill="black" font-size="13" font-family="Helvetica Neue">Un-retry-able or Unknown Error</tspan>
+        </text>
+      </g>
+      <g id="Graphic_197">
+        <text fill="black">
+          <path id="TextPath1" d="M -301.18053 12.454563 L -154.92753 12.454563 L -154.92753 32.68191 L -301.18053 32.68191 Z"></path>
+          <textPath pathLength="332.960696655275">
+            <tspan y="0" x="0" fill="black" font-size="13" font-family="Helvetica Neue">Known Retry-able Error</tspan>
+          </textPath>
+        </text>
+      </g>
+      <g id="Graphic_200">
+        <text fill="black">
+          <path id="TextPath2" d="M -198.12487 -160.01246 L -36.687873 -160.01246 L -36.687873 -139.78512 L -198.12487 -139.78512 Z"></path>
+          <textPath pathLength="363.328696655277">
+            <tspan y="0" x="0" fill="black" font-size="13" font-family="Helvetica Neue">Manual Fix (Code or Data)</tspan>
+          </textPath>
+        </text>
+      </g>
+      <g id="Graphic_229">
+        <text fill="black">
+          <path id="TextPath3" d="M -472.69523 -58.04535 L -381.30223 -58.04535 L -381.30223 -37.818 L -472.69523 -37.818 Z"></path>
+          <textPath pathLength="223.240696655273">
+            <tspan y="0" x="0" fill="black" font-size="13" font-family="Helvetica Neue">Manual / Auto</tspan>
+          </textPath>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

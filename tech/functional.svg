@@ -1,0 +1,121 @@
+<svg height="223.25" width="579.4434" viewBox="505.5 180 579.4434 223.25" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill="none" stroke-dasharray="none" stroke-opacity="1" fill-opacity="1" stroke="none" id="Coding">
+    <title>Coding</title>
+    <g id="Coding_Logic">
+      <title>Logic</title>
+      <g id="Graphic_32">
+        <rect fill="white" height="30" width="94" y="180.5" x="695"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="30" width="94" y="180.5" x="695"></rect>
+        <text fill="black" transform="translate(700 188.332)">
+          <tspan y="11" x="21.33" fill="black" font-size="12" font-family="Helvetica Neue">Routine</tspan>
+        </text>
+      </g>
+      <g id="Graphic_33">
+        <rect fill="white" height="30" width="94" y="256.5" x="631"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="30" width="94" y="256.5" x="631"></rect>
+        <text fill="black" transform="translate(636 264.332)">
+          <tspan y="11" x="23.43" fill="black" font-size="12" font-family="Helvetica Neue">Output</tspan>
+        </text>
+      </g>
+      <g id="Graphic_34">
+        <rect fill="white" height="30" width="94" y="256.5" x="756"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="30" width="94" y="256.5" x="756"></rect>
+        <text fill="black" transform="translate(761 264.332)">
+          <tspan y="11" x="12.882" fill="black" font-size="12" font-family="Helvetica Neue">Formatting</tspan>
+        </text>
+      </g>
+      <g id="Graphic_35">
+        <rect fill="white" height="30" width="94" y="256.5" x="881"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="30" width="94" y="256.5" x="881"></rect>
+        <text fill="black" transform="translate(886 264.332)">
+          <tspan y="11" x="6.534" fill="black" font-size="12" font-family="Helvetica Neue">Apply Effects</tspan>
+        </text>
+      </g>
+      <g id="Line_36">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="248.92738" x2="697.0085" y1="210.5" x1="729.3684"></line>
+      </g>
+      <g id="Line_37">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="248.77932" x2="784.7637" y1="210.5" x1="754.0395"></line>
+      </g>
+      <g id="Line_38">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" d="M 789 196.7325 C 817.6224 198.68038 853.7916 203.3826 881 214.5 C 904.6075 224.14608 916.4958 236.58957 922.4271 247.3879"></path>
+      </g>
+      <g id="Graphic_45">
+        <rect fill="white" height="30" width="94" y="256.5" x="506"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="30" width="94" y="256.5" x="506"></rect>
+        <text fill="black" transform="translate(511 264.332)">
+          <tspan y="11" x="1.218" fill="black" font-size="12" font-family="Helvetica Neue">Business Logic</tspan>
+        </text>
+      </g>
+      <g id="Line_46">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" d="M 695 197.12479 C 665.5478 199.2878 628.0005 204.24054 600 215.5 C 576.4144 224.98416 564.4877 236.97857 558.5251 247.4316"></path>
+      </g>
+      <g id="Line_50">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="271.5" x2="621.1" y1="271.5" x1="600"></line>
+      </g>
+      <g id="Line_51">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="271.5" x2="746.1" y1="271.5" x1="725"></line>
+      </g>
+      <g id="Line_52">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="271.5" x2="871.1" y1="271.5" x1="850"></line>
+      </g>
+      <g id="Graphic_53">
+        <path fill="#ffffc0" d="M 730.75 362.2032 C 730.75 357.65616 729.2228 357.0936 718.0672 352.5936 L 717.9494 352.54704 C 706.7349 348 706.6182 348 695.1091 348 C 679.78444 348 610.5 348 610.5 348 L 610.5 396 L 730.75 396 L 730.75 362.2032 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M 730.75 362.2032 C 730.75 357.65616 729.2228 357.0936 718.0672 352.5936 L 717.9494 352.54704 C 706.7349 348 706.6182 348 695.1091 348 C 679.78444 348 610.5 348 610.5 348 L 610.5 396 L 730.75 396 L 730.75 362.2032 Z M 730.75 361.96896 C 730.75 357.65616 730.63216 357.65616 706.6182 357.65616 L 706.6182 357.65616 C 706.6182 348.04704 706.6182 348 695.8138 348"></path>
+        <text fill="black" transform="translate(615.5 357.664)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Apply side effect as </tspan>
+          <tspan y="25.336" x="0" fill="black" font-size="12" font-family="Helvetica Neue">late as possible.</tspan>
+        </text>
+      </g>
+      <g id="Group_67">
+        <g id="Graphic_70">
+          <path fill="#abd2ff" d="M 949.4434 352.7153 L 949.4434 391.58814 C 949.4434 398.12656 938.9006 403.25 925.4434 403.25 C 911.9863 403.25 901.4434 398.12656 901.4434 391.58814 L 901.4434 352.7153 L 903.8429 352.7153 C 903.8429 357.0049 912.7135 361.78627 925.4434 361.78627 C 938.1733 361.78627 947.044 357.0049 947.044 352.7153 Z"></path>
+        </g>
+        <g id="Graphic_69">
+          <path fill="#d5e8ff" d="M 925.2417 341.7471 C 938.0022 341.15947 947.1493 346.29083 947.3782 351.2618 C 947.6071 356.2328 938.9703 362.1831 926.2099 362.7707 C 913.4494 363.3583 904.3023 358.22697 904.0734 353.256 C 903.8445 348.285 912.4812 342.3347 925.2417 341.7471 Z"></path>
+        </g>
+        <g id="Graphic_68">
+          <title>icn-body</title>
+          <path fill="#2783f8" d="M 925.4434 341.05343 C 911.9863 341.05343 901.4434 346.17688 901.4434 352.7153 L 901.4434 391.58814 C 901.4434 398.12656 911.9863 403.25 925.4434 403.25 C 938.9006 403.25 949.4434 398.12656 949.4434 391.58814 L 949.4434 352.7153 C 949.4434 346.17688 938.9006 341.05343 925.4434 341.05343 Z M 947.044 391.58814 C 947.044 395.87776 938.1733 400.65912 925.4434 400.65912 C 912.7135 400.65912 903.8429 395.87776 903.8429 391.58814 L 903.8429 383.76693 C 907.6896 387.66004 915.8078 390.29173 925.4434 390.29173 C 935.0791 390.29173 943.1973 387.66004 947.044 383.76693 Z M 947.044 378.6299 C 947.044 382.9195 938.1733 387.70086 925.4434 387.70086 C 912.7135 387.70086 903.8429 382.9195 903.8429 378.6299 L 903.8429 370.80866 C 907.6896 374.70178 915.8078 377.3354 925.4434 377.3354 C 935.0791 377.3354 943.1973 374.70178 947.044 370.80866 Z M 947.044 365.67356 C 947.044 369.96123 938.1733 374.7426 925.4434 374.7426 C 912.7135 374.7426 903.8429 369.96123 903.8429 365.67356 L 903.8429 357.85234 C 907.6896 361.7435 915.8078 364.37715 925.4434 364.37715 C 935.0791 364.37715 943.1973 361.7435 947.044 357.85234 Z M 925.4434 361.78627 C 912.7135 361.78627 903.8429 357.0049 903.8429 352.7153 C 903.8429 348.42567 912.7135 343.6443 925.4434 343.6443 C 938.1733 343.6443 947.044 348.42567 947.044 352.7153 C 947.044 357.0049 938.1733 361.78627 925.4434 361.78627 Z"></path>
+        </g>
+      </g>
+      <g id="Group_71">
+        <title>icn-ui-cloud</title>
+        <g id="Graphic_72">
+          <title>cloud</title>
+          <path fill="#2783f8" d="M 1050.4434 350.625 C 1041.5618 350.625 1034.5756 356.7091 1033.5988 364.47017 C 1029.7283 365.05313 1026.5975 367.4238 1025.3102 370.72527 C 1020.0058 372.1088 1015.9434 376.3702 1015.9434 381.7159 C 1015.9434 388.17505 1021.7136 393.375 1028.8809 393.375 L 1072.0059 393.375 C 1079.1733 393.375 1084.9434 388.17505 1084.9434 381.7159 C 1084.9434 378.2959 1083.0998 375.23345 1080.4282 373.09207 C 1079.928 366.26373 1073.884 360.81505 1066.2789 360.4614 C 1063.6828 354.7659 1057.7272 350.625 1050.4434 350.625 Z M 1050.4434 354.51136 C 1056.4011 354.51136 1061.1621 357.95274 1062.8419 362.83013 L 1063.3141 364.22727 L 1064.8644 364.22727 L 1065.5372 364.22727 C 1071.4776 364.22727 1076.3184 368.5897 1076.3184 373.9432 L 1076.3184 374.91477 L 1077.1939 375.52105 C 1079.2294 376.89876 1080.6309 379.2539 1080.6309 381.7159 C 1080.6309 386.1386 1076.9136 389.48864 1072.0059 389.48864 L 1028.8809 389.48864 C 1023.9733 389.48864 1020.2559 386.1386 1020.2559 381.7159 C 1020.2559 377.7907 1023.3803 374.74377 1027.3306 374.12584 L 1028.7472 373.88294 L 1029.0146 372.60627 C 1029.6615 369.98686 1032.236 368.11364 1035.3497 368.11364 L 1037.5059 368.11364 L 1037.5059 366.17045 C 1037.5059 359.62193 1043.1769 354.51136 1050.4434 354.51136 Z"></path>
+        </g>
+      </g>
+      <g id="Group_73">
+        <g id="Graphic_76">
+          <ellipse fill="#4b9fff" ry="4.66255850360954" rx="4.91325902123812" cy="350.5754" cx="799.5232"></ellipse>
+          <ellipse stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke="gray" ry="4.66255850360954" rx="4.91325902123812" cy="350.5754" cx="799.5232"></ellipse>
+        </g>
+        <g id="Graphic_75">
+          <ellipse fill="#abd3ff" ry="4.66255850360956" rx="4.91325902123821" cy="393.704" cx="779.8702"></ellipse>
+          <ellipse stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke="gray" ry="4.66255850360956" rx="4.91325902123821" cy="393.704" cx="779.8702"></ellipse>
+        </g>
+        <g id="Graphic_74">
+          <title>icn-body</title>
+          <path fill="#2783f8" d="M 799.7508 342.02738 L 801.5692 342.2008 C 806.0068 343.4318 808.3192 346.30704 808.7749 350.591 C 808.3778 355.55573 806.3068 357.0886 801.8038 358.88698 L 802.0068 358.88698 L 802.0068 367.9858 L 815.9107 367.9858 C 819.7572 367.9858 822.875 370.86104 822.875 374.4085 L 822.875 385.11944 C 827.1975 386.32263 829.3904 389.26423 829.8303 393.409 C 829.8303 398.13827 825.7898 401.9726 820.8062 401.9726 C 815.8227 401.9726 811.7822 398.13827 811.7822 393.409 C 812.1431 388.744 814.0607 386.9863 818.363 385.2693 L 818.363 375.2606 C 818.363 373.64635 817.2936 372.2676 815.9107 372.2676 L 784.7167 372.2676 C 783.3361 372.2676 782.2667 373.64635 782.2667 375.2606 L 782.2667 385.1644 C 786.5351 386.35903 788.6715 389.32846 789.1047 393.409 C 789.1047 398.13827 785.0642 401.9726 780.0806 401.9726 C 775.0971 401.9726 771.0566 398.13827 771.0566 393.409 C 771.4288 388.65193 773.39155 386.9649 777.7547 385.2222 L 777.7547 374.4085 C 777.7547 370.86104 780.8725 367.9858 784.7167 367.9858 L 797.4948 367.9858 L 797.4948 358.88698 L 797.6979 358.88698 C 793.3686 357.68165 791.1667 354.74433 790.7268 350.591 C 790.7268 345.86173 794.7673 342.02738 799.7508 342.02738 Z M 820.8062 389.1272 C 818.3133 389.1272 816.2942 391.0433 816.2942 393.409 C 816.2942 395.7747 818.3133 397.6908 820.8062 397.6908 C 823.2969 397.6908 825.3183 395.7747 825.3183 393.409 C 825.3183 391.0433 823.2969 389.1272 820.8062 389.1272 Z M 780.0806 389.1272 C 777.59 389.1272 775.5686 391.0433 775.5686 393.409 C 775.5686 395.7747 777.59 397.6908 780.0806 397.6908 C 782.5735 397.6908 784.5927 395.7747 784.5927 393.409 C 784.5927 391.0433 782.5735 389.1272 780.0806 389.1272 Z M 799.7508 346.3092 C 797.2579 346.3092 795.2388 348.2253 795.2388 350.591 C 795.2388 352.9567 797.2579 354.8728 799.7508 354.8728 C 802.2437 354.8728 804.2629 352.9567 804.2629 350.591 C 804.2629 348.2253 802.2437 346.3092 799.7508 346.3092 Z"></path>
+        </g>
+      </g>
+      <g id="Line_77">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="361.85894" x2="813.3147" y1="286.5" x1="908.9617"></line>
+      </g>
+      <g id="Line_78">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="331.16253" x2="926.4846" y1="286.5" x1="927.619"></line>
+      </g>
+      <g id="Line_79">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="353.1778" x2="1027.5115" y1="286.5" x1="946.2751"></line>
+      </g>
+    </g>
+  </g>
+</svg>

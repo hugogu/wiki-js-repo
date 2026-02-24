@@ -1,0 +1,151 @@
+<svg height="318" width="556" viewBox="612.5 -243.5 556 318" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker color="#009051" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+    <marker color="#ff2f92" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker_2" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+    <marker color="#0096ff" markerHeight="8" markerWidth="10" viewBox="-9 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker_3" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M -8 0 L 0 3 L 0 -3 Z"></path>
+      </g>
+    </marker>
+    <marker color="#0096ff" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker_4" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker_5" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill="none" stroke-dasharray="none" stroke-opacity="1" fill-opacity="1" stroke="none" id="Canvas___">
+    <title>交易类型</title>
+    <g id="Canvas____资金单视图">
+      <title>资金单视图</title>
+      <g id="Graphic_591">
+        <circle fill="#ccc" r="122.500195742982" cy="-84.5" cx="899"></circle>
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M 985.6205 -171.12048 C 1033.4599 -123.2813 1033.4599 -45.718705 985.6205 2.120485 C 937.7813 49.95992 860.2187 49.95992 812.3795 2.120485 C 764.5401 -45.718705 764.5401 -123.2813 812.3795 -171.12048 C 860.2187 -218.95992 937.7813 -218.95992 985.6205 -171.12048"></path>
+      </g>
+      <g id="Graphic_562">
+        <circle fill="#c0ffff" r="27.5000439423022" cy="-84.5" cx="899"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="27.5000439423022" cy="-84.5" cx="899"></circle>
+      </g>
+      <g id="Graphic_563">
+        <circle fill="#ccc" r="27.5000439423022" cy="46.5" cx="1109"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="27.5000439423022" cy="46.5" cx="1109"></circle>
+      </g>
+      <g id="Line_564">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#009051" marker-end="url(#FilledArrow_Marker)" y2="26.701988" x2="1077.2627" y1="-69.941785" x1="922.3376"></line>
+      </g>
+      <g id="Graphic_571">
+        <circle fill="#ccc" r="27.5000439423021" cy="-215.5" cx="705.53024"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="27.5000439423021" cy="-215.5" cx="705.53024"></circle>
+      </g>
+      <g id="Graphic_572">
+        <text fill="black" transform="translate(928.3389 -59.98916)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Transfer</tspan>
+        </text>
+      </g>
+      <g id="Line_573">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#ff2f92" marker-end="url(#FilledArrow_Marker_2)" y2="-194.52805" x2="736.5031" y1="-99.9213" x1="876.2248"></line>
+      </g>
+      <g id="Graphic_574">
+        <text fill="black" transform="translate(719.0355 -185.0768)">
+          <tspan y="11" x="10375976e-13" fill="black" font-size="12" font-family="Helvetica Neue">Direct Debit out</tspan>
+        </text>
+      </g>
+      <g id="Line_575">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#ff2f92" marker-end="url(#FilledArrow_Marker_2)" d="M 733.0111 -216.52994 C 758.4706 -215.81627 797.3007 -210.4795 830.5 -188 C 859.0359 -168.67808 876.4258 -141.42142 886.5407 -119.72926"></path>
+      </g>
+      <g id="Graphic_576">
+        <text fill="black" transform="translate(835.2255 -157.73049)">
+          <tspan y="11" x="6.5579984" fill="black" font-size="12" font-family="Helvetica Neue">Direct Debit </tspan>
+          <tspan y="25.336" x="20.231998" fill="black" font-size="12" font-family="Helvetica Neue">Return</tspan>
+        </text>
+      </g>
+      <g id="Graphic_577">
+        <circle fill="#ccc" r="27.5000439423022" cy="-215.5" cx="1109"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="27.5000439423022" cy="-215.5" cx="1109"></circle>
+      </g>
+      <g id="Line_578">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#0096ff" marker-start="url(#FilledArrow_Marker_3)" y2="-200.94178" x2="1085.6624" y1="-104.29801" x1="930.7373"></line>
+      </g>
+      <g id="Graphic_579">
+        <text fill="black" transform="translate(923.6658 -130.90423)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Direct Debit In</tspan>
+        </text>
+      </g>
+      <g id="Line_580">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#0096ff" marker-end="url(#FilledArrow_Marker_4)" d="M 905.6029 -111.19974 C 913.4758 -133.84013 930.3021 -166.04324 965.5 -188 C 999.64 -209.29688 1041.8517 -215.2073 1071.6292 -216.3771"></path>
+      </g>
+      <g id="Graphic_581">
+        <text fill="black" transform="translate(982.3611 -226.23664)">
+          <tspan y="11" x="16.576" fill="black" font-size="12" font-family="Helvetica Neue">Direct Debit </tspan>
+          <tspan y="25.336" x="28.912" fill="black" font-size="12" font-family="Helvetica Neue">Refund</tspan>
+        </text>
+      </g>
+      <g id="Line_582">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#009051" marker-end="url(#FilledArrow_Marker)" d="M 1081.5221 47.60612 C 1052.2299 47.331566 1004.9366 42.66521 967 19 C 936.2816 -.16245856 919.1563 -27.129232 909.7764 -48.73254"></path>
+      </g>
+      <g id="Graphic_583">
+        <text fill="black" transform="translate(1005.8628 30.575015)">
+          <tspan y="11" x="16.787998" fill="black" font-size="12" font-family="Helvetica Neue">Transfer </tspan>
+          <tspan y="25.336" x="2.1119984" fill="black" font-size="12" font-family="Helvetica Neue">Bounce-back</tspan>
+        </text>
+      </g>
+      <g id="Graphic_586">
+        <circle fill="#ccc" r="27.5000439423021" cy="39" cx="705.53024"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="27.5000439423021" cy="39" cx="705.53024"></circle>
+      </g>
+      <g id="Line_587">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#009051" marker-end="url(#FilledArrow_Marker)" y2="-64.373335" x2="867.4704" y1="24.200151" x1="728.71505"></line>
+      </g>
+      <g id="Graphic_588">
+        <text fill="black" transform="translate(741.1564 -4.598295)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Transfer</tspan>
+        </text>
+      </g>
+      <g id="Line_589">
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#009051" marker-end="url(#FilledArrow_Marker)" d="M 892.4881 -57.778 C 884.8187 -34.70552 868.7129 -1.882055 836 19 C 805.8832 38.224833 769.4722 42.36113 742.7765 42.185944"></path>
+      </g>
+      <g id="Graphic_590">
+        <text fill="black" transform="translate(839.7351 -39.85026)">
+          <tspan y="11" x="16.787998" fill="black" font-size="12" font-family="Helvetica Neue">Transfer </tspan>
+          <tspan y="25.336" x="2.1119984" fill="black" font-size="12" font-family="Helvetica Neue">Bounce-back</tspan>
+        </text>
+      </g>
+      <g id="Graphic_592">
+        <circle fill="#c0ffff" r="27.5000439423021" cy="-84.5" cx="1140.5"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="27.5000439423021" cy="-84.5" cx="1140.5"></circle>
+      </g>
+      <g id="Line_593">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker_5)" y2="-84.5" x2="1103.1" y1="-84.5" x1="926.5"></line>
+      </g>
+      <g id="Graphic_594">
+        <text fill="black" transform="translate(943.2167 -103.836)">
+          <tspan y="11" x="47606363e-20" fill="black" font-size="12" font-family="Helvetica Neue">Direct Credit</tspan>
+        </text>
+      </g>
+      <g id="Graphic_595">
+        <circle fill="#c0ffff" r="27.5000439423021" cy="-84.5" cx="640.5"></circle>
+        <circle stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" r="27.5000439423021" cy="-84.5" cx="640.5"></circle>
+      </g>
+      <g id="Line_596">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker_5)" y2="-84.5" x2="677.9" y1="-84.5" x1="871.5"></line>
+      </g>
+      <g id="Graphic_597">
+        <text fill="black" transform="translate(691.947 -103.836)">
+          <tspan y="11" x="50803806e-20" fill="black" font-size="12" font-family="Helvetica Neue">Withdraw</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

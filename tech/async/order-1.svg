@@ -1,0 +1,92 @@
+<svg height="129.89842" width="383.9396" viewBox="-849.2729 -1456.8984 383.9396 129.89842" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker color="black" markerHeight="6" markerWidth="7" viewBox="-1 -3 7 6" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 4.8 0 L 0 -1.8 L 0 1.8 Z"></path>
+      </g>
+    </marker>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="StickArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M 8 0 L 0 0 M 0 -3 L 8 0 L 0 3"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Sync_To_Async">
+      <title>Sync To Async</title>
+      <g id="Graphic_672">
+        <rect fill="#c0ffff" height="27" width="90" y="-1440" x="-735.8333"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="27" width="90" y="-1440" x="-735.8333"></rect>
+        <text fill="black" transform="translate(-730.8333 -1433.668)">
+          <tspan y="11" x="3.22" fill="black" font-size="12" font-family="Helvetica Neue">Order Service</tspan>
+        </text>
+      </g>
+      <g id="Graphic_673">
+        <rect fill="#c0ffff" height="27" width="90" y="-1440" x="-555.83333"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="27" width="90" y="-1440" x="-555.83333"></rect>
+        <text fill="black" transform="translate(-550.83333 -1433.668)">
+          <tspan y="11" x="19.558" fill="black" font-size="12" font-family="Helvetica Neue">Cashier</tspan>
+        </text>
+      </g>
+      <g id="Line_674">
+        <path stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" d="M -645.8333 -1436.8328 C -633.2317 -1438.6641 -618.54155 -1440 -602.5 -1440 C -590.50524 -1440 -579.0816 -1439.2531 -568.6241 -1438.1107"></path>
+      </g>
+      <g id="Line_675">
+        <path stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" d="M -555.83333 -1416.2413 C -568.6395 -1414.372 -583.5763 -1413 -599.8333 -1413 C -611.6038 -1413 -622.7888 -1413.7192 -633.0315 -1414.8257"></path>
+      </g>
+      <g id="Graphic_676">
+        <text fill="black" transform="translate(-614.12694 -1456.8984)">
+          <tspan y="11" x="58264504e-20" fill="black" font-size="12" font-family="Helvetica Neue">Pay</tspan>
+        </text>
+      </g>
+      <g id="Graphic_677">
+        <path fill="#c0ffc0" d="M -722.3333 -1354.5 L -659.3333 -1354.5 C -651.8813 -1354.5 -645.8333 -1348.452 -645.8333 -1341 C -645.8333 -1333.548 -651.8813 -1327.5 -659.3333 -1327.5 L -722.3333 -1327.5 C -729.7853 -1327.5 -735.8333 -1333.548 -735.8333 -1341 C -735.8333 -1348.452 -729.7853 -1354.5 -722.3333 -1354.5 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M -722.3333 -1354.5 L -659.3333 -1354.5 C -651.8813 -1354.5 -645.8333 -1348.452 -645.8333 -1341 C -645.8333 -1333.548 -651.8813 -1327.5 -659.3333 -1327.5 L -722.3333 -1327.5 C -729.7853 -1327.5 -735.8333 -1333.548 -735.8333 -1341 C -735.8333 -1348.452 -729.7853 -1354.5 -722.3333 -1354.5 Z"></path>
+        <text fill="black" transform="translate(-721.8333 -1348.168)">
+          <tspan y="11" x="14.11" fill="black" font-size="12" font-family="Helvetica Neue">Payed</tspan>
+        </text>
+      </g>
+      <g id="Line_678">
+        <line stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" y2="-1367.4" x2="-690.8333" y1="-1413" x1="-690.8333"></line>
+      </g>
+      <g id="Graphic_680">
+        <path fill="#ffffc0" d="M -488.33333 -1369.7763 C -488.33333 -1373.8497 -489.65413 -1374.3536 -499.3022 -1378.3849 L -499.40413 -1378.4266 C -509.1032 -1382.5 -509.20405 -1382.5 -519.1579 -1382.5 C -532.41165 -1382.5 -592.3333 -1382.5 -592.3333 -1382.5 L -592.3333 -1339.5 L -488.33333 -1339.5 L -488.33333 -1369.7763 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M -488.33333 -1369.7763 C -488.33333 -1373.8497 -489.65413 -1374.3536 -499.3022 -1378.3849 L -499.40413 -1378.4266 C -509.1032 -1382.5 -509.20405 -1382.5 -519.1579 -1382.5 C -532.41165 -1382.5 -592.3333 -1382.5 -592.3333 -1382.5 L -592.3333 -1339.5 L -488.33333 -1339.5 L -488.33333 -1369.7763 Z M -488.33333 -1369.9861 C -488.33333 -1373.8497 -488.43525 -1373.8497 -509.20405 -1373.8497 L -509.20405 -1373.8497 C -509.20405 -1382.4579 -509.20405 -1382.5 -518.54845 -1382.5"></path>
+        <text fill="black" transform="translate(-587.3333 -1378)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">1. Slow.</tspan>
+          <tspan y="30" x="0" fill="black" font-size="12" font-family="PingFang SC">2. Dependency.</tspan>
+        </text>
+      </g>
+      <g id="Line_681">
+        <line stroke-width="1" stroke-dasharray="1.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="-1413.149" x2="-590.5122" y1="-1382.5" x1="-561.0211"></line>
+      </g>
+      <g id="Line_693">
+        <line stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" y2="-1434.6386" x2="-748.6072" y1="-1440" x1="-786.6667"></line>
+      </g>
+      <g id="Line_694">
+        <line stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" y2="-1414.7752" x2="-775.2227" y1="-1420.2479" x1="-735.8333"></line>
+      </g>
+      <g id="Graphic_695">
+        <text fill="black" transform="translate(-838.7446 -1445.966)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Request</tspan>
+        </text>
+      </g>
+      <g id="Graphic_696">
+        <text fill="black" transform="translate(-849.2729 -1421.5946)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Response</tspan>
+        </text>
+      </g>
+      <g id="Graphic_737">
+        <path fill="#ccc" d="M -834.5 -1354.5 L -771.5 -1354.5 C -764.048 -1354.5 -758 -1348.452 -758 -1341 C -758 -1333.548 -764.048 -1327.5 -771.5 -1327.5 L -834.5 -1327.5 C -841.952 -1327.5 -848 -1333.548 -848 -1341 C -848 -1348.452 -841.952 -1354.5 -834.5 -1354.5 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M -834.5 -1354.5 L -771.5 -1354.5 C -764.048 -1354.5 -758 -1348.452 -758 -1341 C -758 -1333.548 -764.048 -1327.5 -771.5 -1327.5 L -834.5 -1327.5 C -841.952 -1327.5 -848 -1333.548 -848 -1341 C -848 -1348.452 -841.952 -1354.5 -834.5 -1354.5 Z"></path>
+        <text fill="black" transform="translate(-834 -1348.168)">
+          <tspan y="11" x="10.108" fill="black" font-size="12" font-family="Helvetica Neue">Booked</tspan>
+        </text>
+      </g>
+      <g id="Line_738">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#StickArrow_Marker)" y2="-1341" x2="-745.7333" y1="-1341" x1="-758"></line>
+      </g>
+    </g>
+  </g>
+</svg>

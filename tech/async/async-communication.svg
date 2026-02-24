@@ -1,0 +1,87 @@
+<svg height="151.5" width="453.1442" viewBox="-608.5 -786.5 453.1442 151.5" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker color="black" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+    <marker color="black" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="StickArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M 8 0 L 0 0 M 0 -3 L 8 0 L 0 3"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Sync_To_Async">
+      <title>Sync To Async</title>
+      <g id="Line_555">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" y2="-753.01305" x2="-165.7558" y1="-753.5" x1="-535.108"></line>
+      </g>
+      <g id="Line_556">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" y2="-666.5" x2="-165.7558" y1="-666.5" x1="-535.108"></line>
+      </g>
+      <g id="Graphic_557">
+        <text fill="black" transform="translate(-579.5 -761.5)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">调用方</tspan>
+        </text>
+      </g>
+      <g id="Graphic_558">
+        <text fill="black" transform="translate(-603.5 -674.5)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">服务提供方</tspan>
+        </text>
+      </g>
+      <g id="Line_559">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-676.1946" x2="-509.9473" y1="-753.4879" x1="-525.9407"></line>
+      </g>
+      <g id="Line_560">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-743.7297" x2="-490.54554" y1="-666.5" x1="-505.94133"></line>
+      </g>
+      <g id="Line_561">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-676.1944" x2="-468.6152" y1="-753.4334" x1="-484.60743"></line>
+      </g>
+      <g id="Line_562">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-743.6755" x2="-449.21344" y1="-666.5" x1="-464.608"></line>
+      </g>
+      <g id="Line_563">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-675.66775" x2="-267.67796" y1="-753.1891" x1="-299.27443"></line>
+      </g>
+      <g id="Line_564">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-675.54095" x2="-243.9751" y1="-753.1618" x1="-278.6069"></line>
+      </g>
+      <g id="Line_565">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-743.3441" x2="-217.73952" y1="-666.5" x1="-231.94133"></line>
+      </g>
+      <g id="Line_566">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-745.2072" x2="-199.98084" y1="-666.5" x1="-260.608"></line>
+      </g>
+      <g id="Graphic_567">
+        <text fill="black" transform="translate(-504.874 -781.5)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">同步阻塞</tspan>
+        </text>
+      </g>
+      <g id="Graphic_568">
+        <text fill="black" transform="translate(-273.162 -778)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">异步非阻塞</tspan>
+        </text>
+      </g>
+      <g id="Line_569">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-676.2225" x2="-387.14094" y1="-753.3244" x1="-401.9409"></line>
+      </g>
+      <g id="Line_570">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-743.5679" x2="-367.21197" y1="-666.5" x1="-382.608"></line>
+      </g>
+      <g id="Line_571">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-676.2737" x2="-364.1845" y1="-753.291" x1="-376.6076"></line>
+      </g>
+      <g id="Line_572">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#StickArrow_Marker)" y2="-743.5223" x2="-343.14236" y1="-666.5" x1="-357.94133"></line>
+      </g>
+      <g id="Graphic_573">
+        <text fill="black" transform="translate(-398.5 -657)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">同步非阻塞</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

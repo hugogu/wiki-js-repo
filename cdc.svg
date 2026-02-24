@@ -1,0 +1,120 @@
+<svg height="245" width="558.014" viewBox="807 -92 558.014 245" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <filter y="-116.5" x="751.1986" filterUnits="userSpaceOnUse" id="Shadow">
+      <feGaussianBlur stdDeviation="1.308" result="blur" in="SourceAlpha"></feGaussianBlur>
+      <feOffset dy="2" dx="0" result="offset" in="blur"></feOffset>
+      <feFlood result="flood" flood-opacity=".5" flood-color="black"></feFlood>
+      <feComposite result="color" operator="in" in2="offset" in="flood"></feComposite>
+      <feMerge>
+        <feMergeNode in="color"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Dual_Writes">
+      <title>Dual Writes</title>
+      <g id="Graphic_40">
+        <rect fill="#ccc" height="96" width="185.5" y="56.5" x="807.5"></rect>
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 807.5 56.5 L 993 56.5 L 993 152.5 L 807.5 152.5 Z"></path>
+        <text fill="black" transform="translate(812.5 132.136)">
+          <tspan y="12" x="33.696" fill="black" font-size="13" font-family="Helvetica Neue">Transaction Scope</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_41">
+        <rect fill="white" height="43.5" width="125" y="-27.5" x="837.75"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="43.5" width="125" y="-27.5" x="837.75"></rect>
+        <text fill="black" transform="translate(842.75 -13.945999)">
+          <tspan y="13" x="34.302" fill="black" font-size="14" font-family="Helvetica Neue">Service</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_42">
+        <rect fill="white" height="38" width="125" y="83" x="837.75"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="83" x="837.75"></rect>
+        <text fill="black" transform="translate(842.75 93.804)">
+          <tspan y="13" x="23.27" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_43">
+        <path fill="white" d="M 1260.5 -3.6412263 L 1282.75 -36.016226 L 1327.25 -36.016226 L 1349.5 -3.6412263 L 1327.25 28.733774 L 1282.75 28.733774 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1260.5 -3.6412263 L 1282.75 -36.016226 L 1327.25 -36.016226 L 1349.5 -3.6412263 L 1327.25 28.733774 L 1282.75 28.733774 Z"></path>
+        <text fill="black" transform="translate(1287.75 -11.837225)">
+          <tspan y="13" x=".527" fill="black" font-size="14" font-family="Helvetica Neue">Topic</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_44">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="-37.399612" x2="900.5301" y1="-90.5" x1="901"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Line_45">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="73.1" x2="900.25" y1="16" x1="900.25"></line>
+      </g>
+      <g id="Graphic_47">
+        <text fill="black" transform="translate(871.7563 -71.26288)">
+          <tspan y="11" x="22026825e-20" fill="black" font-size="12" font-family="Helvetica Neue">1. Request</tspan>
+        </text>
+      </g>
+      <g id="Graphic_48">
+        <text fill="black" transform="translate(848.908 25.884775)">
+          <tspan y="11" x="55422333e-20" fill="black" font-size="12" font-family="Helvetica Neue">1.1 DB Persistance</tspan>
+        </text>
+      </g>
+      <g id="Graphic_50">
+        <path fill="#c0ffc0" d="M 1019.5 126.53036 L 1019.5 82.469645 C 1019.5 79.42946 1044.7412 76.96206 1075.842 76.96206 C 1106.9428 76.96206 1132.184 79.42946 1132.184 82.469645 L 1132.184 126.53036 C 1132.184 129.57054 1106.9428 132.03794 1075.842 132.03794 C 1044.7412 132.03794 1019.5 129.57054 1019.5 126.53036"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1019.5 126.53036 L 1019.5 82.469645 C 1019.5 79.42946 1044.7412 76.96206 1075.842 76.96206 C 1106.9428 76.96206 1132.184 79.42946 1132.184 82.469645 L 1132.184 126.53036 C 1132.184 129.57054 1106.9428 132.03794 1075.842 132.03794 C 1044.7412 132.03794 1019.5 129.57054 1019.5 126.53036 M 1019.5 82.469645 C 1019.5 85.50983 1044.7412 87.97723 1075.842 87.97723 C 1106.9428 87.97723 1132.184 85.50983 1132.184 82.469645"></path>
+        <text fill="black" transform="translate(1024.5 90.8618)">
+          <tspan y="13" x="22.95" fill="black" font-size="14" font-family="Helvetica Neue">Bin Log / </tspan>
+          <tspan y="29.392" x="3.510999" fill="black" font-size="14" font-family="Helvetica Neue">Logical Replica</tspan>
+        </text>
+      </g>
+      <g id="Graphic_51">
+        <rect fill="#c0ffc0" height="38" width="89" y="83" x="1260.5"></rect>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1260.5 83 L 1349.5 83 L 1349.5 121 L 1260.5 121 Z M 1269.4 83 L 1269.4 121 M 1340.6 121 L 1340.6 83"></path>
+        <text fill="black" transform="translate(1274.4 85.608)">
+          <tspan y="13" x="15.564" fill="black" font-size="14" font-family="Helvetica Neue">CDC </tspan>
+          <tspan y="29.392" x="16.467" fill="black" font-size="14" font-family="Helvetica Neue">Task</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Line_52">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="102.59347" x2="1250.6006" y1="103.88534" x1="1132.184"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Line_53">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="38.633774" x2="1305" y1="83" x1="1305"></line>
+      </g>
+      <g filter="url(#Shadow)" id="Line_54">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="103.55689" x2="1009.601" y1="102.88985" x1="962.75"></line>
+      </g>
+      <g id="Graphic_55">
+        <text fill="black">
+          <path id="TextPath1" d="M 1129.5455 96.5094 L 1249.5735 96.5094 L 1249.5735 110.0094 L 1129.5455 110.0094 Z"></path>
+          <textPath pathLength="267.055999999997">
+            <tspan y="0" x=".014531346" fill="black" font-size="12" font-family="Helvetica Neue">2. Capture Changes</tspan>
+          </textPath>
+        </text>
+      </g>
+      <g id="Graphic_56">
+        <text fill="black" transform="translate(1249.986 52.598975)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">2.1 Convert to Event</tspan>
+        </text>
+      </g>
+      <g filter="url(#Shadow)" id="Graphic_62">
+        <path fill="#ffffc0" d="M 1204 -32.710543 C 1204 -42.038985 1201.464 -43.1931 1182.939 -52.42504 L 1182.7433 -52.52056 C 1164.1204 -61.849 1163.9267 -61.849 1144.8146 -61.849 C 1119.3664 -61.849 1004.3125 -61.849 1004.3125 -61.849 L 1004.3125 36.625 L 1204 36.625 L 1204 -32.710543 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 1204 -32.710543 C 1204 -42.038985 1201.464 -43.1931 1182.939 -52.42504 L 1182.7433 -52.52056 C 1164.1204 -61.849 1163.9267 -61.849 1144.8146 -61.849 C 1119.3664 -61.849 1004.3125 -61.849 1004.3125 -61.849 L 1004.3125 36.625 L 1204 36.625 L 1204 -32.710543 Z M 1204 -33.191096 C 1204 -42.038985 1203.8043 -42.038985 1163.9267 -42.038985 L 1163.9267 -42.038985 C 1163.9267 -61.752495 1163.9267 -61.849 1145.9848 -61.849"></path>
+        <text fill="black" transform="translate(1009.3125 -53.395996)">
+          <tspan y="13" x="0" fill="black" font-size="14" font-family="Helvetica Neue">Pros: No development work </tspan>
+          <tspan y="29.392" x="0" fill="black" font-size="14" font-family="Helvetica Neue">required in business layer. </tspan>
+          <tspan y="61.784" x="0" fill="black" font-size="14" font-family="Helvetica Neue">Cons: Leak internal data </tspan>
+          <tspan y="78.175995" x="0" fill="black" font-size="14" font-family="Helvetica Neue">persistent model.</tspan>
+        </text>
+      </g>
+      <g id="Line_90">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="56.5" x2="983.8238" y1="36.625" x1="1018.4286"></line>
+      </g>
+    </g>
+  </g>
+</svg>

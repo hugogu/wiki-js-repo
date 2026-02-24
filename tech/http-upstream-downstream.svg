@@ -1,0 +1,49 @@
+<svg height="121" width="315.5" viewBox="346.5 164.5 315.5 121" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill="none" stroke-opacity="1" stroke="none" fill-opacity="1" stroke-dasharray="none" id="Engineering">
+    <title>Engineering</title>
+    <g id="Engineering_Upstream_&amp;_Downstream">
+      <title>Upstream &amp; Downstream</title>
+      <g id="Graphic_62">
+        <rect fill="white" height="36" width="80" y="244.5" x="347"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="244.5" x="347"></rect>
+        <text fill="black" transform="translate(352 251.5)">
+          <tspan y="17" x="19" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">上游</tspan>
+        </text>
+      </g>
+      <g id="Graphic_63">
+        <rect fill="white" height="36" width="80" y="244.5" x="581.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="36" width="80" y="244.5" x="581.5"></rect>
+        <text fill="black" transform="translate(586.5 251.5)">
+          <tspan y="17" x="19" fill="black" font-size="16" font-weight="bold" font-family="PingFang SC">下游</tspan>
+        </text>
+      </g>
+      <g id="Line_64">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="262.5" x2="571.6" y1="262.5" x1="427"></line>
+      </g>
+      <g id="Graphic_65">
+        <text fill="black" transform="translate(451.7988 244.5)">
+          <tspan y="14" x="26" fill="black" font-size="13" font-family="PingFang SC">数据流向</tspan>
+          <tspan y="32" x="0" fill="black" font-size="13" font-family="PingFang SC">（如请求、命令）</tspan>
+        </text>
+      </g>
+      <g id="Graphic_66">
+        <path fill="#ffffc0" d="M 551.2988 178.6114 C 551.2988 174.25382 550.0923 173.7147 541.27916 169.4022 L 541.18606 169.35758 C 532.32636 165 532.2342 165 523.14176 165 C 511.03496 165 456.2988 165 456.2988 165 L 456.2988 211 L 551.2988 211 L 551.2988 178.6114 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 551.2988 178.6114 C 551.2988 174.25382 550.0923 173.7147 541.27916 169.4022 L 541.18606 169.35758 C 532.32636 165 532.2342 165 523.14176 165 C 511.03496 165 456.2988 165 456.2988 165 L 456.2988 211 L 551.2988 211 L 551.2988 178.6114 Z M 551.2988 178.38692 C 551.2988 174.25382 551.2057 174.25382 532.2342 174.25382 L 532.2342 174.25382 C 532.2342 165.04508 532.2342 165 523.69846 165"></path>
+        <text fill="black" transform="translate(461.2988 171)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">通信协议关系：</tspan>
+          <tspan y="30" x="0" fill="black" font-size="12" font-family="PingFang SC">请求或消息</tspan>
+        </text>
+      </g>
+      <g id="Line_67">
+        <line stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="262.5" x2="449.01947" y1="211" x1="486.88707"></line>
+      </g>
+    </g>
+  </g>
+</svg>

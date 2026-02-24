@@ -1,0 +1,132 @@
+<svg height="129.89842" width="390.7094" viewBox="143.29061 -1458.8984 390.7094 129.89842" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker color="black" markerHeight="4" markerWidth="7" viewBox="-1 -1 7 4" stroke-miterlimit="10" stroke-linejoin="miter" id="HalfStickArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M 4.8 0 L 0 0 M 0 1.8 L 4.8 0"></path>
+      </g>
+    </marker>
+    <marker color="#00fa00" markerHeight="4" markerWidth="7" viewBox="-1 -1 7 4" stroke-miterlimit="10" stroke-linejoin="miter" id="HalfStickArrow_Marker_2" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M 4.8 0 L 0 0 M 0 1.8 L 4.8 0"></path>
+      </g>
+    </marker>
+    <marker color="black" markerHeight="6" markerWidth="7" viewBox="-1 -3 7 6" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 4.8 0 L 0 -1.8 L 0 1.8 Z"></path>
+      </g>
+    </marker>
+    <marker color="#00fa00" markerHeight="6" markerWidth="7" viewBox="-1 -3 7 6" stroke-miterlimit="10" stroke-linejoin="miter" id="StickArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M 4.8 0 L 0 0 M 0 -1.8 L 4.8 0 L 0 1.8"></path>
+      </g>
+    </marker>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="StickArrow_Marker_2" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="none" d="M 8 0 L 0 0 M 0 -3 L 8 0 L 0 3"></path>
+      </g>
+    </marker>
+    <marker color="#00fa00" markerHeight="6" markerWidth="7" viewBox="-1 -3 7 6" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker_2" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 4.8 0 L 0 -1.8 L 0 1.8 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Sync_To_Async">
+      <title>Sync To Async</title>
+      <g id="Graphic_703">
+        <rect fill="#c0ffff" height="27" width="90" y="-1442" x="263.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="27" width="90" y="-1442" x="263.5"></rect>
+        <text fill="black" transform="translate(268.5 -1435.668)">
+          <tspan y="11" x="3.22" fill="black" font-size="12" font-family="Helvetica Neue">Order Service</tspan>
+        </text>
+      </g>
+      <g id="Graphic_704">
+        <rect fill="#c0ffff" height="27" width="90" y="-1442" x="443.5"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" height="27" width="90" y="-1442" x="443.5"></rect>
+        <text fill="black" transform="translate(448.5 -1435.668)">
+          <tspan y="11" x="19.558" fill="black" font-size="12" font-family="Helvetica Neue">Cashier</tspan>
+        </text>
+      </g>
+      <g id="Line_705">
+        <path stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#HalfStickArrow_Marker)" d="M 353.5 -1438.8328 C 366.1016 -1440.6641 380.7918 -1442 396.83333 -1442 C 408.8281 -1442 420.2517 -1441.2531 430.70926 -1440.1107"></path>
+      </g>
+      <g id="Line_706">
+        <path stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#00fa00" marker-end="url(#HalfStickArrow_Marker_2)" d="M 443.5 -1418.2413 C 430.69383 -1416.372 415.757 -1415 399.5 -1415 C 387.7295 -1415 376.5445 -1415.7192 366.3018 -1416.8257"></path>
+      </g>
+      <g id="Graphic_707">
+        <text fill="black" transform="translate(385.2064 -1458.8984)">
+          <tspan y="11" x="58264504e-20" fill="black" font-size="12" font-family="Helvetica Neue">Pay</tspan>
+        </text>
+      </g>
+      <g id="Graphic_708">
+        <path fill="#c0c0ff" d="M 277 -1356.5 L 340 -1356.5 C 347.452 -1356.5 353.5 -1350.452 353.5 -1343 C 353.5 -1335.548 347.452 -1329.5 340 -1329.5 L 277 -1329.5 C 269.548 -1329.5 263.5 -1335.548 263.5 -1343 C 263.5 -1350.452 269.548 -1356.5 277 -1356.5 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M 277 -1356.5 L 340 -1356.5 C 347.452 -1356.5 353.5 -1350.452 353.5 -1343 C 353.5 -1335.548 347.452 -1329.5 340 -1329.5 L 277 -1329.5 C 269.548 -1329.5 263.5 -1335.548 263.5 -1343 C 263.5 -1350.452 269.548 -1356.5 277 -1356.5 Z"></path>
+        <text fill="black" transform="translate(277.5 -1350.168)">
+          <tspan y="11" x="6.886" fill="black" font-size="12" font-family="Helvetica Neue">Pay Sent</tspan>
+        </text>
+      </g>
+      <g id="Line_709">
+        <line stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" y2="-1369.4" x2="308.5" y1="-1415" x1="308.5"></line>
+      </g>
+      <g id="Line_713">
+        <line stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" y2="-1436.4594" x2="250.72068" y1="-1442" x1="210.5"></line>
+      </g>
+      <g id="Line_714">
+        <line stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="black" marker-end="url(#FilledArrow_Marker)" y2="-1416.7722" x2="223.94435" y1="-1422.2586" x1="263.5"></line>
+      </g>
+      <g id="Graphic_715">
+        <text fill="black" transform="translate(158.78583 -1447.9424)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Request</tspan>
+        </text>
+      </g>
+      <g id="Graphic_716">
+        <text fill="black" transform="translate(151.0593 -1423.7538)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Response</tspan>
+        </text>
+      </g>
+      <g id="Graphic_717">
+        <path fill="#c0ffc0" d="M 389.5 -1356.5 L 452.5 -1356.5 C 459.952 -1356.5 466 -1350.452 466 -1343 C 466 -1335.548 459.952 -1329.5 452.5 -1329.5 L 389.5 -1329.5 C 382.048 -1329.5 376 -1335.548 376 -1343 C 376 -1350.452 382.048 -1356.5 389.5 -1356.5 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M 389.5 -1356.5 L 452.5 -1356.5 C 459.952 -1356.5 466 -1350.452 466 -1343 C 466 -1335.548 459.952 -1329.5 452.5 -1329.5 L 389.5 -1329.5 C 382.048 -1329.5 376 -1335.548 376 -1343 C 376 -1350.452 382.048 -1356.5 389.5 -1356.5 Z"></path>
+        <text fill="black" transform="translate(390 -1350.168)">
+          <tspan y="11" x="14.11" fill="black" font-size="12" font-family="Helvetica Neue">Payed</tspan>
+        </text>
+      </g>
+      <g id="Line_718">
+        <path stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#00fa00" marker-end="url(#StickArrow_Marker)" d="M 339.2485 -1415 C 351.9306 -1408.6489 366.77552 -1400.2075 380.2064 -1390 C 391.02237 -1381.7799 399.1953 -1373.7262 405.2735 -1366.6726"></path>
+      </g>
+      <g id="Graphic_741">
+        <path fill="#ccc" d="M 164.5 -1356.5 L 227.5 -1356.5 C 234.952 -1356.5 241 -1350.452 241 -1343 C 241 -1335.548 234.952 -1329.5 227.5 -1329.5 L 164.5 -1329.5 C 157.048 -1329.5 151 -1335.548 151 -1343 C 151 -1350.452 157.048 -1356.5 164.5 -1356.5 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M 164.5 -1356.5 L 227.5 -1356.5 C 234.952 -1356.5 241 -1350.452 241 -1343 C 241 -1335.548 234.952 -1329.5 227.5 -1329.5 L 164.5 -1329.5 C 157.048 -1329.5 151 -1335.548 151 -1343 C 151 -1350.452 157.048 -1356.5 164.5 -1356.5 Z"></path>
+        <text fill="black" transform="translate(165 -1350.168)">
+          <tspan y="11" x="10.108" fill="black" font-size="12" font-family="Helvetica Neue">Booked</tspan>
+        </text>
+      </g>
+      <g id="Line_742">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#StickArrow_Marker_2)" y2="-1343" x2="253.6" y1="-1343" x1="241"></line>
+      </g>
+      <g id="Line_743">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#StickArrow_Marker_2)" y2="-1343" x2="366.1" y1="-1343" x1="353.5"></line>
+      </g>
+      <g id="Graphic_747">
+        <path fill="#ffffc0" d="M 530.66667 -1389.5562 C 530.66667 -1392.2511 529.25697 -1392.5845 518.9595 -1395.2515 L 518.8507 -1395.2791 C 508.49886 -1397.974 508.3912 -1397.974 497.7674 -1397.974 C 483.62154 -1397.974 419.66667 -1397.974 419.66667 -1397.974 L 419.66667 -1369.526 L 530.66667 -1369.526 L 530.66667 -1389.5562 Z"></path>
+        <path stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="black" d="M 530.66667 -1389.5562 C 530.66667 -1392.2511 529.25697 -1392.5845 518.9595 -1395.2515 L 518.8507 -1395.2791 C 508.49886 -1397.974 508.3912 -1397.974 497.7674 -1397.974 C 483.62154 -1397.974 419.66667 -1397.974 419.66667 -1397.974 L 419.66667 -1369.526 L 530.66667 -1369.526 L 530.66667 -1389.5562 Z M 530.66667 -1389.695 C 530.66667 -1392.2511 530.5579 -1392.2511 508.3912 -1392.2511 L 508.3912 -1392.2511 C 508.3912 -1397.9461 508.3912 -1397.974 498.41784 -1397.974"></path>
+        <text fill="black" transform="translate(424.66667 -1392.25)">
+          <tspan y="13" x="0" fill="black" font-size="12" font-family="PingFang SC">Take it an action.</tspan>
+        </text>
+      </g>
+      <g id="Line_748">
+        <line stroke-width="1" stroke-dasharray="1.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" y2="-1415" x2="399.5" y1="-1397.974" x1="440.7256"></line>
+      </g>
+      <g id="Line_749">
+        <line stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#00fa00" marker-end="url(#FilledArrow_Marker_2)" y2="-1394.066" x2="227.8636" y1="-1415" x1="276.88608"></line>
+      </g>
+      <g id="Graphic_750">
+        <text fill="black" transform="translate(143.29061 -1399.42)">
+          <tspan y="11" x="0" fill="black" font-size="12" font-family="Helvetica Neue">Notification</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

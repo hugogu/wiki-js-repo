@@ -1,0 +1,103 @@
+<svg height="424" width="291" viewBox="802.5 351.5 291 424" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <marker color="#7f8080" markerHeight="8" markerWidth="10" viewBox="-1 -4 10 8" stroke-miterlimit="10" stroke-linejoin="miter" id="FilledArrow_Marker" markerUnits="strokeWidth" overflow="visible" orient="auto">
+      <g>
+        <path stroke-width="1" stroke="currentColor" fill="currentColor" d="M 8 0 L 0 -3 L 0 3 Z"></path>
+      </g>
+    </marker>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.19.5\n2022-03-15 11:13:20 +0000</metadata>
+  <g fill-opacity="1" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" id="System_Design">
+    <title>System Design</title>
+    <g id="System_Design_Dual_Writes">
+      <title>Dual Writes</title>
+      <g id="Graphic_292">
+        <rect fill="#ccc" height="268.5" width="290" y="506.5" x="803"></rect>
+        <path stroke-width="1" stroke-dasharray="4.0,4.0" stroke-linejoin="round" stroke-linecap="round" stroke="gray" d="M 803 506.5 L 1093 506.5 L 1093 775 L 803 775 Z"></path>
+        <text fill="black" transform="translate(808 754.636)">
+          <tspan y="12" x="85.946" fill="black" font-size="13" font-family="Helvetica Neue">Transaction Scope</tspan>
+        </text>
+      </g>
+      <g id="Graphic_293">
+        <rect fill="white" height="43.5" width="125" y="403.15526" x="824.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="43.5" width="125" y="403.15526" x="824.25"></rect>
+        <text fill="black" transform="translate(829.25 416.70926)">
+          <tspan y="13" x="34.302" fill="black" font-size="14" font-family="Helvetica Neue">Service</tspan>
+        </text>
+      </g>
+      <g id="Graphic_294">
+        <rect fill="white" height="38" width="125" y="533" x="824.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="533" x="824.25"></rect>
+        <text fill="black" transform="translate(829.25 543.804)">
+          <tspan y="13" x="16.788" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity A</tspan>
+        </text>
+      </g>
+      <g id="Line_295">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="393.25526" x2="886.75" y1="352" x1="886.75"></line>
+      </g>
+      <g id="Line_296">
+        <line stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#7f8080" marker-end="url(#FilledArrow_Marker)" y2="523.1" x2="886.75" y1="446.65526" x1="886.75"></line>
+      </g>
+      <g id="Graphic_297">
+        <text fill="black" transform="translate(857.74 366.27264)">
+          <tspan y="11" x="22026825e-20" fill="black" font-size="12" font-family="Helvetica Neue">1. Request</tspan>
+        </text>
+      </g>
+      <g id="Graphic_298">
+        <text fill="black" transform="translate(835.408 461.46364)">
+          <tspan y="11" x="55422333e-20" fill="black" font-size="12" font-family="Helvetica Neue">1.1 DB Persistance</tspan>
+        </text>
+      </g>
+      <g id="Graphic_299">
+        <rect fill="#c0ffc0" height="38" width="125" y="533" x="949.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="533" x="949.25"></rect>
+        <text fill="black" transform="translate(954.25 543.804)">
+          <tspan y="13" x="27.806" fill="black" font-size="14" font-family="Helvetica Neue">Outbox A</tspan>
+        </text>
+      </g>
+      <g id="Graphic_303">
+        <rect fill="white" height="38" width="125" y="589" x="824.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="589" x="824.25"></rect>
+        <text fill="black" transform="translate(829.25 599.804)">
+          <tspan y="13" x="16.529" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity B</tspan>
+        </text>
+      </g>
+      <g id="Graphic_304">
+        <rect fill="white" height="38" width="125" y="645" x="824.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="645" x="824.25"></rect>
+        <text fill="black" transform="translate(829.25 655.804)">
+          <tspan y="13" x="16.27" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity C</tspan>
+        </text>
+      </g>
+      <g id="Graphic_305">
+        <rect fill="white" height="38" width="125" y="701" x="824.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="701" x="824.25"></rect>
+        <text fill="black" transform="translate(829.25 711.804)">
+          <tspan y="13" x="16.396" fill="black" font-size="14" font-family="Helvetica Neue">Data Entity D</tspan>
+        </text>
+      </g>
+      <g id="Graphic_317">
+        <rect fill="#c0ffc0" height="38" width="125" y="589" x="949.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="589" x="949.25"></rect>
+        <text fill="black" transform="translate(954.25 599.804)">
+          <tspan y="13" x="27.547" fill="black" font-size="14" font-family="Helvetica Neue">Outbox B</tspan>
+        </text>
+      </g>
+      <g id="Graphic_318">
+        <rect fill="#c0ffc0" height="38" width="125" y="645" x="949.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="645" x="949.25"></rect>
+        <text fill="black" transform="translate(954.25 655.804)">
+          <tspan y="13" x="27.288" fill="black" font-size="14" font-family="Helvetica Neue">Outbox C</tspan>
+        </text>
+      </g>
+      <g id="Graphic_319">
+        <rect fill="#c0ffc0" height="38" width="125" y="701" x="949.25"></rect>
+        <rect stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="gray" height="38" width="125" y="701" x="949.25"></rect>
+        <text fill="black" transform="translate(954.25 711.804)">
+          <tspan y="13" x="27.414" fill="black" font-size="14" font-family="Helvetica Neue">Outbox D</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>
+
